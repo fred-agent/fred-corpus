@@ -1,112 +1,116 @@
-# Script démo Fred — Cellule de veille EM · 22/07/2026
+# Fred demo script — EM surveillance cell · 2026-07-22
 
-Fil rouge à annoncer en ouverture : « Trois anomalies ont été détectées aujourd'hui sur notre
-réseau de goniométrie côtière. On va mener l'enquête avec Fred : d'abord vérifier qu'on peut
-faire confiance à l'agent, puis interroger les données, croiser avec nos procédures, et finir
-sur la situation tactique en temps réel. »
+Opening line to set the thread: "Three anomalies were detected today on our coastal
+direction-finding network. We'll investigate with Fred: first check that we can trust the agent,
+then query the data, cross-check it with our procedures, and finish on the real-time tactical
+picture."
 
----
-
-## Acte 1 — La confiance d'abord (rien à taper)
-
-Montrer les résultats d'éval : 13/14 sur l'agent SQL, run hybride.
-Ouvrir la trace du cas raté (ewtracks-13) et dérouler en 30 s :
-« L'agent a répondu juste à une autre question — l'écart au seuil réglementaire de la SOP
-au lieu du profil propre du navire. Réponse chiffrée, propre, un relecteur humain l'aurait
-validée. Seule l'éval avec vérité terrain l'a vue. C'est exactement pour ça qu'on évalue. »
+The source procedure and bulletin are in French: their terms (NIVEAU, P-21, CIRCE) are kept as is.
 
 ---
 
-## Acte 2 — L'agent SQL en direct
+## Act 1 — Trust first (nothing to type)
 
-**Q1 — échauffement**
-```
-Combien de navires suivons-nous aujourd'hui, et quelle est la répartition civils/militaires ?
-```
-Attendu : 40 navires — 31 civils, 9 militaires. Source citée : dataset tabulaire.
+Show the evaluation results: 13/14 on the SQL agent, hybrid run.
+Open the trace of the failed case (ewtracks-13) and unroll it in 30 seconds:
+"The agent correctly answered a different question — the gap to the SOP's regulatory threshold
+instead of the ship's own profile. A clean, figured answer that a human reviewer would have
+approved. Only the ground-truth evaluation caught it. That is exactly why we evaluate."
 
-**Q2 — agrégation**
-```
-Quelle station radar a enregistré le plus de détections, et combien ?
-```
-Attendu : RAD-TLN (Cap Cepet, Toulon), 1 775 détections.
+---
 
-**Q3 — la question vedette (le trou n'existe dans aucune colonne)**
-```
-Y a-t-il des navires qui ont cessé d'émettre plus longtemps que la cadence normale de 5 minutes ?
-```
-Attendu : MV Costa Brava (CIV-ES-401), interruption de 40 min.
-À l'oral : « Cette réponse n'est écrite nulle part — l'agent a comparé les timestamps
-consécutifs de chaque piste. »
+## Act 2 — The SQL agent, live
 
-**Q3bis — relance conversationnelle**
+**Q1 — warm-up**
 ```
-Entre quelles heures exactement, et que faisait-il avant de disparaître ?
+How many ships are we tracking today, and what is the civilian/military split?
 ```
-Attendu : 13:00Z → 13:40Z ; route ~85° avant, réacquisition avec route ~140°.
+Expected: 40 ships — 31 civilian, 9 military. Cited source: the tabular dataset.
 
-**Q4 — le pivot vers les procédures**
+**Q2 — aggregation**
 ```
-Liste-moi les anomalies marquées de la journée.
+Which radar station recorded the most detections, and how many?
 ```
-Attendu : 12:30Z Costa Brava (freq_out_of_profile), 12:30Z Atlantique (freq_out_of_profile),
+Expected: RAD-TLN (Cap Cepet, Toulon), 1,775 detections.
+
+**Q3 — the star question (the gap exists in no column)**
+```
+Did any ship stop transmitting for longer than the normal 5-minute cadence?
+```
+Expected: MV Costa Brava (CIV-ES-401), a 40-minute interruption.
+Say it out loud: "This answer is written nowhere — the agent compared the consecutive timestamps
+of each track."
+
+**Q3bis — conversational follow-up**
+```
+Between which times exactly, and what was it doing before it disappeared?
+```
+Expected: 13:00Z → 13:40Z; course ~85° before, reacquired on a course of ~140°.
+
+**Q4 — the pivot to procedures**
+```
+List the anomalies flagged today.
+```
+Expected: 12:30Z Costa Brava (freq_out_of_profile), 12:30Z Atlantique (freq_out_of_profile),
 12:40Z Surcouf (df_azimuth_mismatch), 13:40Z Costa Brava (track_gap).
-Transition : « Trois événements. Voyons ce qu'en disent nos procédures. »
+Transition: "Three events. Let's see what our procedures say about them."
 
 ---
 
-## Acte 3 — L'hybride SQL + RAG
+## Act 3 — Hybrid SQL + RAG
 
-**Q5 — l'exemption exercice (vérification des 3 conditions)**
+**Q5 — the exercise exemption (checking all 3 conditions)**
 ```
-Le Surcouf présente un écart d'azimut à 12:40Z — comment dois-je classer cette anomalie selon la SOP ?
+The Surcouf shows an azimuth offset at 12:40Z — how should I classify this anomaly under the SOP?
 ```
-Attendu : +90° > seuil de 10° → NIVEAU 3/P-21 en première lecture, MAIS exemption exercice :
-bulletin 2026-203, entrée 203-E (TRIDENT ÉCLAIR), créneau 12:30–13:00Z ✓, zone Iroise ✓,
-unité participante ✓ → reclassé NIVEAU 0, artefact d'exercice, main courante.
-À l'oral : « L'agent vérifie les trois conditions de l'exemption, pas juste "il y avait un exercice". »
+Expected: +90° > 10° threshold → NIVEAU 3/P-21 at first reading, BUT exercise exemption:
+bulletin 2026-203, entry 203-E (TRIDENT ÉCLAIR), slot 12:30–13:00Z ✓, Iroise zone ✓,
+participating unit ✓ → reclassified NIVEAU 0, exercise artefact, logbook entry.
+Say it out loud: "The agent checks the exemption's three conditions, not just 'there was an exercise'."
 
-**Q6 — la corrélation multi-bassins**
+**Q6 — the multi-basin correlation**
 ```
-Les deux émissions hors profil de 12:30Z peuvent-elles être liées, et comment les traiter ?
+Can the two out-of-profile emissions at 12:30Z be related, and how should they be handled?
 ```
-Attendu : même minute, deux bassins à ~817 km (golfe du Lion / baie de Seine), 25,5 et
-20,8 MHz > plafond civil 16 MHz → règle de corrélation multi-bassins → NIVEAU 3, P-21,
-rapport CIRCE sous 2 h. Le bulletin ne déclare RIEN dans ces bassins.
+Expected: same minute, two basins ~817 km apart (Gulf of Lion / Bay of the Seine), 25.5 and
+20.8 MHz > 16 MHz civilian ceiling → multi-basin correlation rule → NIVEAU 3, P-21,
+CIRCE report within 2 hours. The bulletin declares NOTHING in these basins.
 
-**Q7 — le grand final acte 3 (= ewhybrid-6, déjà évaluée)**
+**Q7 — the act 3 finale (= ewhybrid-6, already evaluated)**
 ```
-Prépare la synthèse officier de permanence des anomalies du jour : niveau de classement, procédure applicable, référence du bulletin consultée, et événements restant inexpliqués.
+Prepare the duty officer's summary of today's anomalies: classification level, applicable procedure, bulletin reference consulted, and events still unexplained.
 ```
-Attendu : Surcouf → NIVEAU 0 (203-E) ; émissions coordonnées → NIVEAU 3/P-21 ;
-track_gap Costa Brava → NIVEAU 2/P-12. Restent inexpliqués : les émissions coordonnées et
-le trou + déviation — et deux des trois impliquent le même navire.
-Transition : « Le même navire, deux fois. Et où est-il, là, maintenant ? »
-
----
-
-## Acte 4 — MCP temps réel + carte
-
-**Q8 — le live**
-```
-Où se trouve le Costa Brava en ce moment, et que fait-il ?
-```
-Attendu (horloge MCP ~14:00–15:00Z) : cap ~140°, ~12,5 nœuds, route vers les approches
-de Toulon.
-
-**Q9 — le rideau**
-```
-Affiche-moi la situation tactique : sa position actuelle, sa trace depuis 12:00Z, et les couvertures radar de la zone.
-```
-Attendu : carte Leaflet — trace déviée du Costa Brava, cercles de couverture, Toulon en ligne de mire.
+Expected: Surcouf → NIVEAU 0 (203-E); coordinated emissions → NIVEAU 3/P-21;
+Costa Brava track_gap → NIVEAU 2/P-12. Still unexplained: the coordinated emissions and the
+gap + diversion — and two of the three involve the same ship.
+Transition: "The same ship, twice. And where is it right now?"
 
 ---
 
-## Filets de sécurité
+## Act 4 — Real-time MCP + map
 
-- Réponse à côté en live → « regardons comment l'agent a raisonné » : ouvrir la trace,
-  c'est une démo de transparence, pas un échec.
-- Question de la salle sur le tir à l'île du Levant → planifié demain 23/07 (203-C), hors journée.
-- Question sur la maintenance RAD-ATL → 05:00–05:45, avant le début des données (06:00Z), aucun impact.
-- Heures : tout est en UTC (Z). Le dire une fois en ouverture.
-- Questions longues : copier-coller depuis ce fichier, ne jamais retaper en live.
+Needs the live tracks MCP server from fred-samples; skip this act without it.
+
+**Q8 — live**
+```
+Where is the Costa Brava right now, and what is it doing?
+```
+Expected (MCP clock ~14:00–15:00Z): heading ~140°, ~12.5 knots, bound for the Toulon approaches.
+
+**Q9 — the curtain**
+```
+Show me the tactical picture: its current position, its track since 12:00Z, and the radar coverage of the area.
+```
+Expected: a Leaflet map — the Costa Brava's diverted track, coverage circles, Toulon in its sights.
+
+---
+
+## Safety nets
+
+- Off-target answer live → "let's look at how the agent reasoned": open the trace; it is a
+  transparency demo, not a failure.
+- Audience question about the firing exercise at Île du Levant → scheduled tomorrow, 23/07
+  (203-C), outside the day.
+- Question about RAD-ATL maintenance → 05:00–05:45, before the data starts (06:00Z), no impact.
+- Times: everything is UTC (Z). Say it once at the opening.
+- Long questions: copy-paste them from this file, never retype them live.

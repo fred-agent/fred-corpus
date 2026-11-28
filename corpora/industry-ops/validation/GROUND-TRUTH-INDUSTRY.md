@@ -19,8 +19,9 @@ aggregates recomputed from the shipped files). As-of date: **2026-07-15**.
 
 - 18 suppliers, all status "approved" in the tab.
 - OTD < 85% (rolling 3 months): TechAlu Foundry SUP-007 at 71%, Baltic Fasteners SUP-002 at 83%.
-- Quality rating < 75: Delta Polymers SUP-005 at 74 — yet 3 open POs exist (PO-2026-1088, -1109,
-  -1110): deliberate inconsistency with SOP §5.3.
+- Quality rating < 75: Delta Polymers SUP-005 at 74, with 3 outstanding POs (PO-2026-1088,
+  -1109, -1110). SOP §5.3 requires an approved recovery plan for new placement and risk acceptance
+  for maintaining open orders. Neither is supplied; the orders alone do not prove unauthorised placement.
 
 ## Stock and orders
 
@@ -32,6 +33,9 @@ aggregates recomputed from the shipped files). As-of date: **2026-07-15**.
 - Below-safety ∧ late-PO = {AL-7043, BR-2204, CN-6120} → 15 active products at risk via BOM:
   all 6 Vektor, 4 Orion (OR-205, OR-230L, OR-260S, OR-310), 2 Atlas (AT-410, AT-560), 3 Pulsar
   (PU-12, PU-16C, PU-22). VK-090 also uses AL-7043 but is discontinued.
+- **All outstanding orders late** is narrower (`industry-7`): only AL-7043, affecting six active
+  Vektor products. BR-2204 also has PO-2026-1103 due 2026-08-03; CN-6120 also has
+  PO-2026-1091 due 2026-08-21. Do not score the three-part answer as correct for this condition.
 
 ## Finance
 
@@ -53,7 +57,9 @@ aggregates recomputed from the shipped files). As-of date: **2026-07-15**.
   §5.3 rating < 75 → suspend new orders; §6.1 safety stock 6 weeks (A) / 4 weeks (B);
   §7.2 > 10 NCRs per part-supplier pair per quarter → special audit within 30 days.
 - Audit AUDIT-SUP-2026-014 (2026-03-12): findings F1 die-temperature drift (porosity root cause),
-  F2 OTD 78→71%, F3 +18% price increase (notified 2026-02-10, effective 2026-03-01, AL-7043
+  F2 OTD 78→71%, context section +18% price increase (notified 2026-02-10, effective 2026-03-01, AL-7043
   39.66→46.80), F4 waiver W-2024-031 expires 2026-05-31 unrenewed. CAP deadline **2026-06-15**.
-- TechAlu compliance as of 2026-07-15: non-compliant on four grounds (§5.1 OTD, lapsed CAP,
-  expired §4.2 waiver, §7.2 NCR threshold).
+- TechAlu as of 2026-07-15: OTD is below target, CAP and waiver dates have passed, and the Q2
+  NCR threshold is exceeded. No CAP closure, waiver renewal or subsequent audit is supplied.
+  Missing records do not prove the actions never occurred. Price and porosity facts support a
+  margin-erosion explanation but do not quantify causal contributions or exclude volume/mix effects.

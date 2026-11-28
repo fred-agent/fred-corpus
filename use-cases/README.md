@@ -10,3 +10,5 @@ Current scenario:
 
 - `reliable-tender-work-completion/` — multi-step tender analysis, real Workspace files and an
   explicit human decision point.
+
+[Usage guide](../docs/architecture/README.md)

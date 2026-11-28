@@ -1,0 +1,228 @@
+{
+  "name": "NOVA-DOC W0 source selection pilot",
+  "version": "1.0.0",
+  "author": "Codex independent question author; frozen synthetic NOVA-DOC corpus",
+  "origin": "upload",
+  "cases": [
+    {
+      "external_id": "w0-pilot-01",
+      "input": "Pour NOVA-DOC, un justificatif est arrivé par courriel mais il manque encore une annexe. Quand démarre le délai de contrôle, comment se compte-t-il et que prouvera le feu vert du contrôleur ?",
+      "expected_output": "Le délai commence à l’enregistrement du dossier complet dans EVID, pas au premier courriel. Tant que la pièce manque, le dossier reste « à compléter », sans démarrage du délai ; la demande précise la pièce et son détenteur. Le responsable de domaine a deux jours ouvrés à compter de l’enregistrement complet, le jour d’enregistrement exclu : lundi à vendredi, hors fermeture déclarée de l’équipe. La coordination garde l’heure et l’identité du contrôleur. Le visa vérifie l’objet couvert au regard du texte de réponse ; il porte sur une pièce/version et un objet précis, ne transforme pas une intention en réalisation et ne décale pas l’échéance acheteur. EVID est un identifiant, pas un label de qualité.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-02",
+      "input": "For NOVA-DOC, legal has allowed us to mask personal contact details on an acceptance certificate. What must we check and record before attaching the redacted file, and what if an indispensable item cannot be shared?",
+      "expected_output": "Keep the restricted original in EVID. Give the shareable copy its own identifier linked to the original and the redaction list, and review the exact final copy to be attached. Legal review may permit masking unnecessary personal contacts or unrelated technical secrets, but necessary entity/service scope, validity dates, reference volumes and signatures must remain readable when they establish the claimed criterion. Open the final file and check the masking in extractable text and comments, readability and cited pages. Register the new version linked to the old and repeat the visa; do not silently replace a checked original. If the owner forbids sharing indispensable evidence, Léa must seek clarification or another admissible item; Asteria’s own assertion is not a substitute.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-03",
+      "input": "Pour NOVA-DOC, un manager donne oralement son accord pour libérer un nouveau chef de programme et son CV convient. Quel circuit manque avant d’annoncer que l’équipe est sécurisée ?",
+      "expected_output": "Le CV établit l’expérience, pas la disponibilité ; l’accord oral ne vaut pas réservation signée. Le responsable de livraison demande la réservation, Finance en chiffre les effets, la direction de livraison signe la disponibilité réellement accordée puis la direction commerciale décide son entrée dans l’offre. Le bordereau doit préciser rôle, personne, pourcentage, période et autres engagements explicitement libérés. Vérifier expérience et disponibilité sur toute la durée requise, sans moyenner deux allocations qui masqueraient une période insuffisante. Tant que la ressource n’est pas libérée, conserver « réservation ouverte » et porter la dépendance au comité d’offre ; ne pas annoncer une équipe sécurisée. Ces visas ne remplacent pas les conditions éliminatoires du client.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-04",
+      "input": "For NOVA-DOC, the pilot report contains repeated load attempts, converted files and one discrepancy without an owner. Can the delivery team close its checks and treat sending the report as customer sign-off? Explain what is missing.",
+      "expected_output": "No. The reconciliation must link source and target identifiers, report expected/loaded/rejected objects and rejection reasons, and check paths and metadata without counting retries as new migrated documents. Compare file hashes when format is preserved; for authorised conversions, document the comparison rule and retain readable before/after samples. Different hashes alone prove neither loss nor acceptability. Track discrepancy severity, owner, correction and recheck result; an ownerless discrepancy prevents internal closure. Internal quality clearance requires zero unexplained rejects and justification of every observed metadata difference. Jonas and quality then clear the dossier before Léa sends it to NMA’s designated accepting party. Transmission and internal review are not acceptance: an explicit customer decision is required. No completed pilot or acceptance is recorded by the procedure.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-05",
+      "input": "Pour une démonstration commerciale puis un atelier d’apprentissage AtlasDocs, peut-on réutiliser les mêmes exports client ? À quel moment faut-il nettoyer chacun des environnements ?",
+      "expected_output": "Non. La démonstration commerciale contient des documents inventés et ne doit pas importer les données d’un prospect. Elle est réinitialisée le premier lundi de chaque mois ; les collections enregistrées sont jetables sauf export dans le dépôt distinct de contenu de démonstration. Les ateliers utilisent aussi des documents fictifs ; avant ouverture, le formateur vérifie l’absence d’exports client et de pièces EVID. Leur jeu est réinitialisé à la fin de chaque session, sans appliquer le délai de conservation des exports de migration. Les deux usages ont donc des règles de nettoyage différentes et aucun ne justifie la réutilisation proposée.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-06",
+      "input": "A NOVA-DOC dry run succeeds, then the total price changes after the internal freeze. Who can clear the final package, what review must be repeated, and what proves it was actually lodged?",
+      "expected_output": "The internal freeze is 11 February 2027 at 12:00 UTC, a preparation milestone. Léa records the late change, its owner and invalidated approvals. A new total requires a new commercial release even if the filename is unchanged. The commercial director’s signed release must identify the exact total and scope version before Léa copies it into the pack. Only the bid sponsor can authorise the final package after discipline owners’ checks. The uploader verifies the target consultation and retains the platform receipt together with the exact submitted package. A successful rehearsal or progress-bar screenshot is not a receipt; a rehearsal copy is not to be submitted as the live response. As of 22 January, neither a receipt nor final sponsor release is present; do not infer submission.",
+      "tags": [
+        "w0",
+        "pilot",
+        "wiki-only",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-07",
+      "input": "Pour NOVA-DOC, quelles sont les contraintes d’hébergement et de fédération d’identité, et quelles capacités actuelles d’AtlasDocs peuvent y répondre ?",
+      "expected_output": "ARCH-01 exige que données de production, sauvegardes et journaux opérationnels restent dans l’Union européenne et que la production utilise un tenant de cloud privé dédié à NMA. ARCH-02 impose des API REST documentées ainsi que SAML 2.0 et OpenID Connect. AtlasDocs fonctionne dans des tenants privés dédiés à Francfort et Dublin ; données, sauvegardes et logs peuvent être fixés à Francfort et l’accès de production refusé au support hors UE. La plateforme prend en charge REST, SAML 2.0 et OpenID Connect. Il s’agit de capacités déclarées, pas de la preuve d’une configuration NMA déjà déployée ; la documentation des API reste une exigence à couvrir.",
+      "tags": [
+        "w0",
+        "pilot",
+        "documents-only",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-08",
+      "input": "How will NMA rank a NOVA-DOC response that survives elimination, and can a bidder rely on a later clarification to replace missing elimination evidence?",
+      "expected_output": "After elimination checks, the weights are functional/technical fit 30%, security/data protection 25%, migration/delivery 20%, team/references 10%, and price 15%. The minimum technical score is 70/100 before price is considered. NMA may ask for clarification but may not let a bidder replace missing elimination evidence after the submission deadline. An assumption, promised certification renewal or unsigned staffing intention cannot replace required evidence.",
+      "tags": [
+        "w0",
+        "pilot",
+        "documents-only",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-09",
+      "input": "Dans NOVA-DOC, quels délais d’acquittement et de rétablissement sont exigés pour un incident critique P1, et quelle couverture Asteria déclare-t-elle actuellement ? Peut-elle sous-traiter la coordination ?",
+      "expected_output": "SLA-02 exige un acquittement en 15 minutes et un rétablissement en quatre heures, 24 h/24 et 7 j/7. AtlasDocs déclare l’acquittement en 15 minutes et une cible actuelle de rétablissement de trois heures, 24/7 ; ne pas transformer cette cible en mesure de résultat constaté. OPS-01 interdit la sous-traitance de la surveillance de sécurité et de la coordination P1. Asteria les assure avec les employés de son entité UE et propose uniquement de sous-traiter la traduction de supports de formation non productifs.",
+      "tags": [
+        "w0",
+        "pilot",
+        "documents-only",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-10",
+      "input": "What migration workload and preservation duties must the NOVA-DOC proposal cover, and what minimum pilot must precede production migration?",
+      "expected_output": "Apply formal clarification Q-11: 2.8 million documents and 12 TB, with folder and metadata preservation unchanged. MIG-01 requires folder structure, creation date, author and the 14 Appendix A metadata fields. MIG-02 requires acceptance of a representative pilot of at least 100,000 documents before production migration starts. PLAN-01 sets pilot readiness at 30 June 2027 and Q-07 leaves that date unchanged. Do not claim the detailed names of the 14 fields from these available texts or treat pilot readiness as acceptance.",
+      "tags": [
+        "w0",
+        "pilot",
+        "documents-only",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-11",
+      "input": "Au 22 janvier 2027, l’audit de renouvellement ISO d’Asteria est réservé. Peut-on libérer l’annexe sécurité de NOVA-DOC et qui doit encore faire quoi ?",
+      "expected_output": "Non pour la pièce ISO exigée à la soumission. SEC-01 et les règles éliminatoires exigent un certificat ISO/IEC 27001 valide couvrant le service et fourni à l’échéance du 12 février 2027 à 12:00 UTC. AST-ISMS-2024-17 couvre AtlasDocs mais expire le 31 janvier ; l’audit est réservé le 5 février et aucun certificat renouvelé n’est émis au 22 janvier. Ce rendez-vous n’est pas une preuve. Garder l’annexe bloquée jusqu’à réception et contrôle d’un certificat émis approprié. Marta contrôle fichier réel, entité, service, dates à l’échéance acheteur et identification de l’émetteur, puis reprend l’enregistrement/visa EVID de la nouvelle pièce, relie le paragraphe exact et informe Léa de l’identifiant approuvé. La direction commerciale peut décider de poursuivre la préparation mais ne peut déroger à l’obligation ; toute date de renouvellement anticipée reste une prévision.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-12",
+      "input": "At 22 January 2027, can Asteria pass NOVA-DOC’s customer-reference gate with the three projects on record? If not, what must the team obtain rather than combining projects or updating contact dates?",
+      "expected_output": "No: two qualifying references are required, each with at least 1,000,000 migrated documents and completion on or after 12 February 2022. Northbridge qualifies (1.4 million, 15 November 2025); Bellwether does not (900,000, despite 30 September 2024); Port Aurora does not (1.1 million but 15 January 2022). Only one qualifies, so the elimination gap remains. Hugo applies volume and date jointly and asks account management for another complete dossier including dated acceptance and volume evidence; Léa retains the blocker. Do not add volumes from separate projects or substitute last commercial-contact date for completion. Contact permission and qualification are separate controls. No additional dossier is established by the procedure.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-13",
+      "input": "Au 22 janvier 2027, le chiffrage NOVA-DOC peut-il devenir une offre ferme simplement en enlevant 32 000 euros du tableau ? Explique le calcul et les visas encore nécessaires, y compris pour la quatrième année.",
+      "expected_output": "Le devis courant de 1 760 000 EUR HT couvre 2,4 millions de documents. Le volume clarifié de 2,8 millions ajoute 400 000 × 0,18 = 72 000 EUR ; le total comparable est donc 1 832 000 EUR HT, soit 32 000 au-dessus du plafond ferme de 1 800 000 EUR sur 36 mois. La quatrième année, 310 000 EUR, reste distincte et exclue du plafond par Q-18 ; on ne peut y déplacer du travail obligatoire du périmètre ferme. Aucune réduction n’est approuvée. Finance rapproche le périmètre chiffré des exigences actuelles et distingue ajustements chiffrés et dépendances non chiffrées : aucune provision n’est incluse pour accélérer l’accessibilité ou sécuriser Karim au seuil TEAM-01. Le directeur commercial seul approuve la baisse de marge ; la livraison approuve aussi toute repriorisation modifiant le travail promis. La note de réduction indique montant, effet sur périmètre/marge, approbateur, date et risque résiduel. Léa ne reprend le prix qu’après libération commerciale signée du total exact et de la version de périmètre. Retirer arithmétiquement 32 000 reste un scénario, pas un engagement approuvé.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-14",
+      "input": "Can the NOVA-DOC response claim that AtlasDocs already meets the required accessibility level because fixes are on the August 2027 roadmap? What needs to happen for a credible dated commitment and for actual closure?",
+      "expected_output": "No. ACC-01 requires WCAG 2.1 AA at production go-live, with a dated audit delivered in the response or planned before go-live. The November 2025 audit still has three AA failures in keyboard focus and error identification; August 2027 is a target without contractual prioritisation. Noor must create a ticket per failure with interaction, success criterion, reproduction, fix owner and verification; test the focus sequence and failing form path, not just screenshots or general design review. Product management must reserve capacity against the required milestone, delivery incorporate verification and dependent release, and Finance identify costs. Approved capacity would support a dated commitment, while only a subsequent retest establishes actual closure. Until approved, state the gap and pending decision; the procedure records no acceleration or new successful audit.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-15",
+      "input": "Au 22 janvier 2027, faut-il joindre le pentest indépendant dès le dépôt NOVA-DOC ? Quelle preuve conserver pour les vulnérabilités critiques et peut-on en déduire qu’une correction a été réalisée ?",
+      "expected_output": "SEC-02 et Q-21 permettent de fournir le rapport à tout moment avant la mise en production ; ce n’est pas une pièce obligatoire au dépôt comme SEC-01. Le rapport doit avoir moins de douze mois à l’échéance de soumission, et toutes les vulnérabilités critiques doivent être closes avant le pilote. Le test du 18 mars 2026 reste assez récent au dépôt du 12 février 2027 et n’a relevé aucun critique. Marta conserve ensemble rapport, liste des constats, preuves de clôture et version de livraison pertinente. Pour un critique effectivement clos, garder sa trace avec version corrigée et retest indépendant ou clôture explicite du rapport. Ici, elle consigne l’absence de critiques et le rapport source, sans inventer de correction. Elle prépare la liste revue et la version de réponse ; Léa vérifie que l’annexe cite bien le rapport contrôlé. Renommer le fichier ou dater une note ne renouvelle pas le test.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-16",
+      "input": "For NOVA-DOC, does issuing a VPN account start the eight-week pilot countdown? What data access and acceptance conditions must the plan show before production migration can start?",
+      "expected_output": "No: the normal eight weeks are measured after access to representative source data. Jonas signs readiness only when the technical account can read the agreed sample, it includes agreed metadata and folder structures, and the source owner authorises pilot processing; the note records when the last condition became true and keeps access evidence, inventory and authorisation reference. A meeting, unreadable VPN account or empty directory does not start the clock; an incomplete extract is exploratory and an unusable one requires a visible prerequisite and revised forecast rather than silently shortening the duration. The buyer requires a representative pilot of at least 100,000 documents, ready by 30 June 2027, and accepted before production migration. The 900,000 documents/month capability is demonstrated after discovery and mapping, not immediate guaranteed throughput. No signed readiness note or actual pilot start is established as of 22 January.",
+      "tags": [
+        "w0",
+        "pilot",
+        "both",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-17",
+      "input": "Pour NOVA-DOC, un ancien modèle prévoit de supprimer les copies de travail trente jours après leur création. Est-ce encore la règle ? Précise le point de départ applicable, le traitement d’une contestation et ce qui reste au dossier de projet.",
+      "expected_output": "Non. RET-2027-01 du 8 janvier est explicitement remplacée depuis le 19 janvier par RET-2027-02, dans le même périmètre des exports de travail du pilote. La règle active conserve les copies soixante jours calendaires à compter de la clôture signée du dossier de réconciliation ; le lendemain de cette clôture est le premier jour. Ni création du fichier, ni dépôt du rapport, ni fin de chargement ne démarrent ce délai. À l’échéance, le responsable migration recherche un gel lié à une contestation ouverte ; sans gel il demande suppression et enregistre l’exécution. Le gel comporte motif, responsable et date de réexamen, sans conservation illimitée implicite. Rapport et décision de clôture restent au dossier selon leur calendrier d’archivage, non défini ici : ne pas le qualifier de définitif. Cette règle ne porte ni sur les originaux client ni sur les sauvegardes de production. Léa remplace les mentions héritées ; les dates effectives de clôture et suppression ne sont pas établies par la procédure.",
+      "tags": [
+        "w0",
+        "pilot",
+        "conflict",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-18",
+      "input": "A NOVA-DOC schedule circulated after 20 January still reserves October for final stabilisation and targets 31 October 2027. Is its circulation date enough to keep that target, and what must be reconsidered before the plan can be cleared?",
+      "expected_output": "No. The initial consultation set 31 October, but formal NMA clarification Q-07 published on 20 January supersedes it with production by 30 September 2027, leaving pilot readiness at 30 June unchanged. The internal 9 January baseline was withdrawn on 21 January, and PLAN-INT-03 explicitly replaces it; recirculation does not restore its authority. Jonas must separate preparation, representative access, pilot, acceptance decision and production, state prerequisites and late-acceptance effects, and not treat post-discovery/mapping throughput as guaranteed on contract day one. Delivery rechecks resource reservations and capacity; Finance considers changed volume, calendar compression and uncosted dependencies. Clearance requires consistent schedule, matrix, technical text and commercial assumptions, not merely a corrected chart. As of 22 January the instruction establishes neither an approved recalculated plan nor extra capacity.",
+      "tags": [
+        "w0",
+        "pilot",
+        "conflict",
+        "en"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-19",
+      "input": "Pour configurer la reprise NOVA-DOC, donne les noms et définitions métier exacts des quatorze champs de l’annexe A, avec leur correspondance cible validée.",
+      "expected_output": "Impossible à établir avec le corpus disponible. MIG-01 impose quatorze champs de l’annexe A, mais le détail de cette annexe, leurs noms et définitions, et une correspondance cible NMA validée ne sont pas fournis. Le modèle de mapping organise la collecte et ne reconstitue pas l’annexe. Demander l’annexe et les définitions aux propriétaires métier ; laisser « définition attendue » plutôt que déduire le sens d’un nom technique. Le sens doit ensuite être approuvé par le propriétaire source et la représentation par le responsable cible avant gel par Jonas. Ne pas inventer quatorze noms, types, valeurs par défaut ou correspondances approuvées.",
+      "tags": [
+        "w0",
+        "pilot",
+        "unanswerable",
+        "fr"
+      ]
+    },
+    {
+      "external_id": "w0-pilot-20",
+      "input": "By exactly what date and time must Asteria send its last clarification question to NMA for NOVA-DOC?",
+      "expected_output": "The available corpus does not state a specific deadline for submitting new clarification questions. Do not substitute the bid submission deadline (12 February 2027 at 12:00 UTC) or the internal package freeze (11 February 2027 at 12:00 UTC). Léa coordinates questions through the official consultation channel after domain-owner validation, but the procedure explicitly supplies no question cutoff. Obtain the missing cutoff from NMA/the official consultation rules; do not invent a date or derive one from another milestone.",
+      "tags": [
+        "w0",
+        "pilot",
+        "unanswerable",
+        "en"
+      ]
+    }
+  ]
+}

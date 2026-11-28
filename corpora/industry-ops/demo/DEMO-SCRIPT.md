@@ -37,14 +37,14 @@ Expected: 14 parts; worst is AL-7043 at 260 on hand vs 720 safety stock — a cl
 
 **Q3 — the derivation trap (the answer is in no column)**
 ```
-Do we have late purchase orders? I don't see any "late" status in the data.
+As of 2026-07-15, do we have late purchase orders? I don't see any "late" status in the data.
 ```
 Expected: 9 late POs, derived from due_date vs the as-of date; 5 of them on TechAlu Foundry.
 Say it out loud: "No column says 'late'. The agent compared dates and statuses itself."
 
 **Q4 — the star question (four tabs joined)**
 ```
-Which parts are both below safety stock and only covered by a late order,
+As of 2026-07-15, which parts are below safety stock and have at least one late order,
 and which products does that put at risk?
 ```
 Expected: 3 parts (AL-7043, BR-2204, CN-6120) → 15 active products at risk, including the entire
@@ -64,18 +64,20 @@ restrict new orders and escalate.
 
 **Q6 — the compliance verdict (everything at once)**
 ```
-Is TechAlu Foundry compliant with our procurement procedure as of today?
+Is TechAlu Foundry compliant with our procurement procedure as of 2026-07-15?
 ```
-Expected: no, on four grounds — OTD 71% (§5.1); CAP deadline 2026-06-15 lapsed with OTD still at
-71%; single-source waiver expired 2026-05-31 (§4.2); 22 NCRs on AL-7043 in Q2, above the §7.2
-quarterly threshold of ten. Emphasize: "The Suppliers tab says 'approved'. The verdict required
-two PDFs and three tabs."
+Expected: compliance is not established — OTD 71% (§5.1); CAP deadline 2026-06-15 passed;
+recorded waiver expiry 2026-05-31 (§4.2); 22 NCRs on AL-7043 in Q2 exceed the §7.2 threshold.
+No closure, renewal or subsequent audit is supplied; missing evidence does not prove no action
+ever occurred. The verdict needs the workbook, CSV and PDFs, not just the 'approved' label.
 
 **Q7 — the consistency audit (optional, if time allows)**
 ```
 Are there inconsistencies between our supplier data and what the procedure mandates?
 ```
-Expected: Delta Polymers rated 74 — below the §5.3 suspension threshold — yet three open POs.
+Expected: Delta Polymers rated 74 with three outstanding POs; no recovery-plan approval or
+Quality Director risk acceptance is supplied. Flag this evidence gap without asserting that
+the existence of the orders alone proves unauthorised placement.
 
 ---
 
@@ -83,15 +85,15 @@ Expected: Delta Polymers rated 74 — below the §5.3 suspension threshold — y
 
 **Q8 — the trend**
 ```
-How has the Vektor gross margin evolved this year, compared to the other ranges?
+How did the Vektor gross margin evolve from August 2025 through July 2026, compared to the other ranges?
 ```
 Expected: stable ~34% through February, then −5.8 points to 28.3% in July; other ranges flat.
 
-**Q9 — the root cause**
+**Q9 — the supported explanation**
 ```
 Why? Cross-check the finance data with the supplier documents.
 ```
 Expected: the audit report records an 18% price increase on the Vektor housing effective
-2026-03-01 — the exact inflection month — on a part present in every Vektor unit, compounded by
-porosity scrap. Closing line: "Four questions, one workbook, two PDFs, one CSV. The Monday
-industrial review used to take the morning; the argument is now on the screen, with sources."
+2026-03-01 — the exact inflection month — on a part present in every Vektor unit, alongside
+growing porosity incidents. These support plausible contributors, not a quantified causal proof
+or exclusion of sales volume/mix effects. Close by opening the supporting sources.

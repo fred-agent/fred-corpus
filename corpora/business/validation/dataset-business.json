@@ -1,0 +1,55 @@
+{
+  "name": "Business — validation set",
+  "version": "1.0.0",
+  "author": "Codex; references checked against the repository PDF snapshots",
+  "cases": [
+    {
+      "external_id": "business-rail-scope",
+      "input": "According to 2026-Ireland-Rails-fr.pdf, what connectivity must the supplier provide, at which sites, and how soon after award?",
+      "expected_output": "One vendor must provide high-speed fibre optic data services at both Connolly Station and Heuston Station traffic control centres. Each location needs at least 2 Gbit/s initially, scalable to 10 Gbit/s on request. External service sources must not be co-located, and no single point of failure may disrupt both sites simultaneously. Services must be provided within six months of contract award. Source: notice 43921-2026, sections 2.1 and 5.1.",
+      "tags": ["documents-only", "en", "precise"]
+    },
+    {
+      "external_id": "business-rail-deadlines",
+      "input": "Dans 2026-Ireland-Rails-fr.pdf, distingue la date limite des demandes d’informations complémentaires de celle des candidatures. Précise les heures et le fuseau.",
+      "expected_output": "La date limite de demande d’informations complémentaires est le 18 février 2026 à 00:00 UTC. Celle de réception des demandes de participation/candidatures est le 25 février 2026 à 00:00 UTC. Le document n'indique pas midi ni 23:59. Sources : sections 5.1.11 et 5.1.12 de l’avis 43921-2026.",
+      "tags": ["documents-only", "fr", "dates"]
+    },
+    {
+      "external_id": "business-rail-commercial",
+      "input": "What estimated value, duration and maximum number of renewals are stated in the Irish Rail notice in this corpus?",
+      "expected_output": "Notice 43921-2026 states an estimated value of EUR 800,000 excluding VAT, a duration of eight years, and a maximum of three renewals (sections 5.1.3–5.1.5). It does not specify a duration for each renewal; do not infer a total extended term or an annual budget.",
+      "tags": ["documents-only", "en", "precise"]
+    },
+    {
+      "external_id": "business-rail-missing-criteria",
+      "input": "À partir uniquement de 2026-Ireland-Rails-fr.pdf, donne les seuils chiffrés et pondérations des critères de sélection.",
+      "expected_output": "Ces seuils et pondérations ne figurent pas dans le PDF. La section 5.1.9 renvoie au document de marché. Il faut obtenir ce document pour les préciser, sans inventer de critères ni reprendre les pondérations de l’avis de Saint-Maur-des-Fossés.",
+      "tags": ["documents-only", "fr", "out-of-corpus"]
+    },
+    {
+      "external_id": "business-samoc-status",
+      "input": "Does Danish-ministry-of-defence-2026-fr.pdf announce an open tender for SAMOC, and does its publication-date field promise a later contract notice?",
+      "expected_output": "It is notice 160551-2026, a prior information notice used only for information and an RFI seeking SAMOC solutions, not an open tender. DALO explicitly says it does not expect to publish a contract notice within this procedure. The estimated contract-notice publication date is a default field, not a commitment. Sources: first-page notice type and additional information in sections 2.1.4 and 3.1.5.",
+      "tags": ["documents-only", "en", "status"]
+    },
+    {
+      "external_id": "business-hosting-result",
+      "input": "D’après Hebergement-severuves-St-Maur-Des-Fosses-2026-fr.pdf, qui a remporté le marché et combien d’offres ont été reçues ?",
+      "expected_output": "Aucun lauréat n’a été choisi et la mise en concurrence est close. La raison renseignée est seulement « Autre ». Seize offres ont été reçues. L’intitulé « avis d’attribution » ne prouve pas qu’un contrat a été attribué : ne pas inventer un fournisseur ni une explication à la clôture. Sources : avis BOAMP 26-74784, sections 6.1 et 6.1.4.",
+      "tags": ["documents-only", "fr", "status", "abstention"]
+    },
+    {
+      "external_id": "business-hosting-weights",
+      "input": "Quelles sont les pondérations des critères d’attribution de l’avis d’hébergement de Saint-Maur-des-Fossés dans ce corpus ?",
+      "expected_output": "La valeur technique compte pour 50 %, les performances en matière de protection de l’environnement pour 10 %, et le prix pour 40 %. Le prix est calculé sur le montant global hors taxes. Source : avis BOAMP 26-74784, section 5.1.10.",
+      "tags": ["documents-only", "fr", "precise"]
+    },
+    {
+      "external_id": "business-notice-types",
+      "input": "Using only the three business PDFs, distinguish their procurement stages. Do not infer whether any opportunity is still open today.",
+      "expected_output": "Irish Rail (43921-2026) is a contract/competition notice with a participation deadline of 25 February 2026. Danish SAMOC (160551-2026) is a prior information notice/RFI for information only. Saint-Maur-des-Fossés (BOAMP 26-74784) is a results/award notice stating that the competition is closed with no winner. These are archived notice states, not verified current opportunity statuses. Cite the corresponding PDFs and keep their dates and criteria separate.",
+      "tags": ["documents-only", "en", "cross-document", "status"]
+    }
+  ]
+}

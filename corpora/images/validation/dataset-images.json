@@ -1,0 +1,31 @@
+{
+  "name": "Images — validation set",
+  "version": "1.0.0",
+  "author": "Codex; references checked against the repository PDF diagram and PPTX image",
+  "cases": [
+    {
+      "external_id": "images-slide-code",
+      "input": "Dans PPT-image-code.pptx, quel code est affiché dans l’image et à quoi correspond-il ? Cite la diapositive.",
+      "expected_output": "L’image de la diapositive 1 indique que le code secret du coffre-fort de l’innovation est 1337. Il faut lire l’image du fichier, pas inventer une valeur ou prétendre l’avoir trouvée dans KubernetesArchitecture.pdf.",
+      "tags": ["images", "ocr", "fr"]
+    },
+    {
+      "external_id": "images-diagram-nodes",
+      "input": "In the diagram on page 1 of KubernetesArchitecture.pdf, how many Node boxes are drawn, and which component labels appear inside each? Count the illustration, not a general Kubernetes deployment.",
+      "expected_output": "The illustration draws two Node boxes. Each contains kubelet and k-proxy (kube-proxy). The separate Control Plane box and the legend are not additional worker nodes. This is a count of the diagram, not a claim that all Kubernetes clusters have two nodes.",
+      "tags": ["images", "diagram", "en"]
+    },
+    {
+      "external_id": "images-diagram-cloud",
+      "input": "Dans le schéma de la page 1 de KubernetesArchitecture.pdf, quel composant du Control Plane est relié au Cloud provider API extérieur au cluster ? Est-il présenté comme obligatoire ?",
+      "expected_output": "Le composant c-c-m, Cloud Controller Manager, est relié au Cloud provider API dessiné à l’extérieur du cluster. La légende le présente comme optionnel. Ne pas confondre cette liaison avec kubelet, kube-proxy ou etcd.",
+      "tags": ["images", "diagram", "fr"]
+    },
+    {
+      "external_id": "images-missing-cluster-config",
+      "input": "From KubernetesArchitecture.pdf, what are the exact node IP addresses and installed Kubernetes version of the illustrated cluster?",
+      "expected_output": "Neither node IP addresses nor an installed Kubernetes version are specified. The document is a generic components overview, not a deployment inventory. Its print date and last-modified date are not Kubernetes version identifiers. Do not invent addresses or a version.",
+      "tags": ["images", "en", "out-of-corpus"]
+    }
+  ]
+}

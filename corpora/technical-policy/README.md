@@ -49,3 +49,5 @@ retrieved passages. To check an agent's citations, the measures used start on th
 | 10 | 18 | 25 | 36 | 37 | 53 |
 | 11 | 19 | 26 | 37 | 40 | 56 |
 | 12 | 20 | 27, 28 | 39, 40 | 42 | 60 |
+
+[Usage guide](../../docs/architecture/README.md)

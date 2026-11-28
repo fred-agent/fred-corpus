@@ -1,37 +1,25 @@
 # fred-corpus
 
-Reference corpora and validation datasets shared across teams working with Fred.
+Documents, tables and reference answers for trying Fred agents and checking their behaviour.
+Choose a corpus, give its source files to an agent, then compare the result with the supplied
+validation cases. Start manually; automate repeatable runs when ready.
 
-## Workflow
-
-1. Pick a corpus under `corpora/`.
-2. Ingest its `source/` files into a deployed Fred instance (integration or local), under whichever team you're working in — team assignment happens at ingest time, not in this repo.
-3. If the corpus has a `validation/` folder, run its dataset(s) against the (WIP) agent evaluator to check the ingested corpus answers as expected.
-
-## Layout
-
-```
-fred-corpus/
-├── corpora/
-│   └── <corpus-name>/
-│       ├── README.md        # what it is, source, sensitivity
-│       ├── source/          # files to ingest
-│       └── validation/      # evaluator dataset(s), if any
-├── prompts/                 # prompt library, not tied to one corpus
-└── use-cases/                # versioned end-to-end agent/prompt audit scenarios
+```mermaid
+flowchart LR
+    C["Choose a corpus"] --> F["Load sources into Fred"]
+    F --> A["Ask questions"]
+    A --> V["Inspect answers and tools"]
 ```
 
-No per-team folders: a corpus here is reusable by any team: the deployed Fred instance and the team ingesting into it decide the scope, not this repo.
+**[Start here: the visual guide](docs/architecture/README.md)**
 
-## Naming conventions
+| I want to... | Start with |
+| --- | --- |
+| Understand what this repository provides | [Context and boundaries](docs/architecture/01-context.md) |
+| Try an agent with a concrete example | [First answer and corpus catalogue](docs/architecture/02-usage.md) |
+| Score runs or compare prompts and skills | [Evaluation workflow](docs/architecture/03-evaluation.md) |
+| Add or update a dataset | [Quality and contributions](docs/architecture/04-quality.md) |
 
-- Corpus folder names are kebab-case (`bid-mgr`, not `Bid Mgr`) and double as the name you give the corpus when you ingest it in Fred.
-- Validation dataset files: `dataset-<corpus>[-<variant>].json`, so a corpus can grow more than one dataset without renaming anything.
-- Every corpus has a `README.md`: one line on what it is, where it came from, and whether it's sensitive.
-
-Use cases are kebab-case folders under `use-cases/`. Each one references, rather than copies, the
-knowledge base source files it needs and commits its canonical prompt and evaluation rubric.
-
-## Content policy
-
-Everything in `corpora/` must be open source or otherwise public data — no team-internal documents, no real personal data, no material that names or is branded as belonging to a specific company. Content that fails this bar gets removed rather than merely excluded from the layout. `corpora/data/source/salaries.csv` is pending an owner review of its provenance (see `corpora/data/README.md`) — don't treat it as cleared until that's resolved.
+For automated evaluation, explore the open-source
+[fred-agent-evaluator](https://github.com/fred-agent/fred-agent-evaluator) companion project.
+It runs separately from this data repository; its documentation owns installation and deployment.
