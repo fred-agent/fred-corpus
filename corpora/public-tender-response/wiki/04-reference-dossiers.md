@@ -1,19 +1,19 @@
 ---
 type: procedure
-description: "Constitution des dossiers de référence et séparation entre qualification et autorisation de contact."
-tags: ["références", "qualification", "preuves"]
+description: "Preparing customer reference dossiers and distinguishing qualification from contact permission."
+tags: ["references", "qualification", "evidence"]
 ---
 
-# Dossiers de référence client
+# Customer reference dossiers
 
-**Responsable :** Hugo Perrin, responsable des références. **État :** procédure active depuis le 13 janvier 2027.
+**Owner:** Hugo Perrin, reference manager. **Status:** procedure active from 13 January 2027.
 
-Chaque référence candidate possède une fiche et les pièces qu’elle cite : périmètre livré, date d’achèvement, nombre de documents réellement migrés et procès-verbal d’acceptation disponible. La fiche ne doit pas confondre volume du patrimoine client et volume migré dans le projet de référence.
+Each proposed reference has a record and the evidence it cites: delivered scope, completion date, number of documents actually migrated and the available acceptance report. The record must not confuse the size of the customer's holdings with the volume migrated in the reference project.
 
-Hugo applique les seuils et la fenêtre temporelle du règlement et de ses clarifications à chaque fiche. La comparaison est conjonctive : une date admissible ne compense pas un volume trop faible. Les références et leurs chiffres disponibles sont dans le registre documentaire ; cette procédure n’ajoute aucun client ni aucun projet à ce registre.
+Hugo applies the thresholds and time window from the tender rules and clarifications to each record. All conditions must hold: an eligible date does not compensate for an insufficient volume. The available references and their figures are in the document register; this procedure adds no customer or project to that register.
 
-Deux contrôles restent distincts. La qualification établit l’adéquation avec les critères du marché. L’autorisation de contact permet de transmettre les coordonnées de l’interlocuteur client. Une autorisation de contact, même récente, ne rend pas une référence hors seuil admissible. Inversement, une référence techniquement admissible ne dispense pas de vérifier ce que son client autorise à partager.
+Two checks remain distinct. Qualification establishes whether the reference meets the tender criteria. Contact permission allows the customer's contact details to be shared. Contact permission, even if recent, does not make a reference outside the thresholds eligible. Conversely, a technically eligible reference does not remove the need to check what the customer allows to be shared.
 
-Après une revue ne laissant pas assez de références admissibles, Hugo demande à la direction de compte un autre dossier complet, avec acceptation datée et preuve du volume. Léa conserve la lacune dans le tableau des points bloquants. Il est interdit dans ce scénario de fusionner les volumes de deux projets distincts pour fabriquer une seule référence, ou de remplacer une date d’achèvement par la date du dernier échange commercial.
+If a review leaves too few eligible references, Hugo asks account management for another complete dossier, including dated acceptance and evidence of the volume. Léa keeps the gap in the blocker list. This scenario forbids combining the volumes of two separate projects to manufacture a single reference, or replacing a completion date with the date of the latest commercial exchange.
 
-Aucun dossier complémentaire n’est attesté par cette page. Seule son entrée effective dans le registre et son contrôle permettent de le compter.
+This page establishes no additional dossier. It can only be counted once it has actually been entered in the register and checked.

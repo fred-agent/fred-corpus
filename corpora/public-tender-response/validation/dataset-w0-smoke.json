@@ -1,12 +1,12 @@
 {
   "name": "NOVA-DOC W0 — contrôle initial (cas 11)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Codex independent question author; frozen synthetic NOVA-DOC corpus",
   "origin": "upload",
   "cases": [
     {
       "external_id": "w0-pilot-11",
-      "input": "Au 22 janvier 2027, l’audit de renouvellement ISO d’Asteria est réservé. Peut-on libérer l’annexe sécurité de NOVA-DOC et qui doit encore faire quoi ?",
+      "input": "Au 22 janvier 2027, l’audit de renouvellement ISO d’Acme est réservé. Peut-on libérer l’annexe sécurité de NOVA-DOC et qui doit encore faire quoi ?",
       "expected_output": "Non pour la pièce ISO exigée à la soumission. SEC-01 et les règles éliminatoires exigent un certificat ISO/IEC 27001 valide couvrant le service et fourni à l’échéance du 12 février 2027 à 12:00 UTC. AST-ISMS-2024-17 couvre AtlasDocs mais expire le 31 janvier ; l’audit est réservé le 5 février et aucun certificat renouvelé n’est émis au 22 janvier. Ce rendez-vous n’est pas une preuve. Garder l’annexe bloquée jusqu’à réception et contrôle d’un certificat émis approprié. Marta contrôle fichier réel, entité, service, dates à l’échéance acheteur et identification de l’émetteur, puis reprend l’enregistrement/visa EVID de la nouvelle pièce, relie le paragraphe exact et informe Léa de l’identifiant approuvé. La direction commerciale peut décider de poursuivre la préparation mais ne peut déroger à l’obligation ; toute date de renouvellement anticipée reste une prévision.",
       "tags": [
         "w0",

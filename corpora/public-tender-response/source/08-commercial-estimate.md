@@ -1,4 +1,4 @@
-# Asteria Digital — commercial estimate
+# Acme — commercial estimate
 
 **Estimate date:** 22 January 2027  
 **Currency:** EUR excluding tax

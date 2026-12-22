@@ -4,6 +4,12 @@ Documents, tables and reference answers for trying Fred agents and checking thei
 Choose a corpus, give its source files to an agent, then compare the result with the supplied
 validation cases. Start manually; automate repeatable runs when ready.
 
+**[Build the Acme demo step by step](use-cases/collaborative-bid-process/README.md)**:
+start with `acme.zip` and its four accounts, add organization and Bid documents
+and assistants, then create a reusable business process and the NOVA-DOC project.
+Finish by checking export and reimport. The guide names the account, files and
+expected result for each step, and distinguishes known gaps from verified behaviour.
+
 ```mermaid
 flowchart LR
     C["Choose a corpus"] --> F["Load sources into Fred"]

@@ -6,9 +6,9 @@ tags: ["SLA", "availability", "contract"]
 
 # Service commitments in a bid
 
-**Authority:** Asteria service director. **Status:** active interpretation decision, 21 January 2027.
+**Authority:** Acme service director. **Status:** active interpretation decision, 21 January 2027.
 
-A buyer's minimum availability and the platform's standard service level are different statements. A formal clarification may change the acceptance floor without changing the standard capability described by Asteria. Neither number alone proves which service level was included in a signed offer.
+A buyer's minimum availability and the platform's standard service level are different statements. A formal clarification may change the acceptance floor without changing the standard capability described by Acme. Neither number alone proves which service level was included in a signed offer.
 
 The service director reviews the proposed availability percentage, maintenance exclusion, incident acknowledgement and restoration targets together. Do not combine the least demanding number from one document with a convenient exclusion from another and call that combination the approved offer. Operations confirms staffing feasibility; commercial management confirms the commercial scope.
 

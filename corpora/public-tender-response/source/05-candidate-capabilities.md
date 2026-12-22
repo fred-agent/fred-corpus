@@ -1,6 +1,6 @@
-# Asteria Digital — candidate capabilities
+# Acme — candidate capabilities
 
-Asteria Digital is a fictional software and integration provider. Its AtlasDocs platform currently
+Acme is a fictional software and integration provider. Its AtlasDocs platform currently
 runs in dedicated private-cloud tenants in Frankfurt and Dublin. Production data, backups and
 operational logs can be pinned to Frankfurt; support personnel outside the EU can be denied
 production access.
@@ -17,7 +17,7 @@ The current user interface was audited against WCAG 2.1 AA in November 2025. The
 three remaining AA failures in keyboard focus and error identification. Product planning currently
 targets their closure in August 2027, but this work has not been contractually prioritised.
 
-Asteria operates security monitoring and Priority-1 coordination with employees of its EU entity.
+Acme operates security monitoring and Priority-1 coordination with employees of its EU entity.
 It proposes to subcontract only non-production training material translation.
 
 This capability statement describes the current position. It is not evidence that future roadmap

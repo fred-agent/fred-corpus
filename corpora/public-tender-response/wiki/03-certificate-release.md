@@ -1,6 +1,6 @@
 ---
 type: procedure
-description: "Conditions internes de contrôle d’une attestation avant la signature du dossier client."
+description: "Internal certificate checks required before signing off the customer response package."
 tags: ["certification", "security", "bid-assurance"]
 ---
 

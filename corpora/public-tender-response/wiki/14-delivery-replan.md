@@ -6,7 +6,7 @@ tags: ["planning", "clarification", "jalons"]
 
 # Reprise du planning de réponse
 
-**Décision :** PLAN-INT-03. **Autorité :** responsable de livraison Asteria. **État :** active depuis le 21 janvier 2027, en remplacement de l’esquisse interne du 9 janvier.
+**Décision :** PLAN-INT-03. **Autorité :** responsable de livraison Acme. **État :** active depuis le 21 janvier 2027, en remplacement de l’esquisse interne du 9 janvier.
 
 La base interne doit être recalculée à partir des réponses formelles de l’acheteur publiées le 20 janvier. Le journal de clarifications donne la date de production applicable et précise le sort du jalon pilote. L’esquisse retirée n’a aucune autorité pour conserver une date qui les contredit, même lorsqu’un document de travail la recopie après le 20 janvier.
 

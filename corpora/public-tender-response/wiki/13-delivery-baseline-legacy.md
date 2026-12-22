@@ -6,7 +6,7 @@ tags: ["planning", "baseline", "historique"]
 
 # Hypothèse de livraison du 9 janvier
 
-**Auteur :** cellule de planification Asteria. **État :** base de travail retirée le 21 janvier 2027 ; voir [l’ordre de replanification](14-delivery-replan.md). Cette page est conservée pour expliquer les écarts entre anciennes versions du plan.
+**Auteur :** cellule de planification Acme. **État :** base de travail retirée le 21 janvier 2027 ; voir [l’ordre de replanification](14-delivery-replan.md). Cette page est conservée pour expliquer les écarts entre anciennes versions du plan.
 
 La première esquisse de réponse utilisait une mise en production au 31 octobre 2027. Elle réservait octobre à la stabilisation finale après la migration et présentait le 30 juin comme date de disponibilité du pilote. Elle reposait sur le texte initial de la consultation et non sur les réponses ultérieures de l’acheteur.
 

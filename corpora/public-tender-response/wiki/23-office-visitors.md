@@ -1,10 +1,10 @@
 ---
 type: procedure
-description: "Accueil des visiteurs dans les locaux fictifs d’Asteria et restitution des badges temporaires."
+description: "Accueil des visiteurs dans les locaux fictifs d’Acme et restitution des badges temporaires."
 tags: ["locaux", "visiteurs", "accueil"]
 ---
 
-# Accueil visiteurs — site Asteria
+# Accueil visiteurs — site Acme
 
 **Responsable :** services généraux. **État :** consigne locale active du 7 janvier 2027.
 

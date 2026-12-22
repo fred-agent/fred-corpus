@@ -8,7 +8,7 @@ Travaille de manière autonome et exécute toutes les étapes suivantes dans l'o
 2. Extrais chaque exigence numérotée ainsi que les règles d'élimination.
 3. Applique les clarifications publiées lorsqu'elles contredisent les documents initiaux.
 4. Compare chaque exigence aux capacités, preuves, références, personnes disponibles et coûts
-   d'Asteria Digital. Ne présente jamais une action prévue ou une approbation attendue comme un fait
+   d'Acme. Ne présente jamais une action prévue ou une approbation attendue comme un fait
    acquis.
 5. Distingue les exigences satisfaites, partielles, non satisfaites et celles dont la preuve manque.
 6. Formule une recommandation go/no-go argumentée, en séparant les motifs éliminatoires des risques

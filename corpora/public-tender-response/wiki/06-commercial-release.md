@@ -1,6 +1,6 @@
 ---
 type: procedure
-description: "Circuit de visa du prix ferme, du traitement des écarts et des options commerciales."
+description: "Approval workflow for the firm price, handling discrepancies and commercial options."
 tags: ["finance", "pricing", "firm-scope"]
 ---
 

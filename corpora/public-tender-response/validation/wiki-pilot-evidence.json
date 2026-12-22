@@ -4,7 +4,7 @@
   "scope": "20-case development pilot for protocol validation only; no held-out, release-readiness, live-retrieval or performance claim. No model/campaign executed.",
   "scenario_date": "2027-01-22",
   "authoring": "Questions independently worded after reading frozen source and wiki content; existing public-tender validation material was not read. Source and question author are separate agents.",
-  "dataset_sha256": "98cf17f1da05f54b03fc1096750550325e51a7ffd43b3d66e48fe0a36a189e68",
+  "dataset_sha256": "4a28b2a14c7314de38fb236ae7719b2893da4d8f08337f52559fadd1b235a913",
   "source_snapshot": {
     "algorithm": "sha256",
     "source_families": {
@@ -67,9 +67,9 @@
       {
         "path": "source/05-candidate-capabilities.md",
         "family": "documents",
-        "sha256": "7e6b77088508332dc84b13aba3cc224963dd678b1ef8016de9d5ca59e635900b",
-        "bytes": 1545,
-        "target_title": "Asteria Digital — candidate capabilities",
+        "sha256": "e1170d3a5f02481b50d4b90c811a8be128ab67b9f7d612c5a7403fe805ea1c70",
+        "bytes": 1520,
+        "target_title": "Acme — candidate capabilities",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -80,9 +80,9 @@
       {
         "path": "source/06-references-and-evidence.md",
         "family": "documents",
-        "sha256": "9754c943070a35329d2394b6f06f0c4a6d002368d3261e391f35d9cafb5607f6",
-        "bytes": 1295,
-        "target_title": "Asteria Digital — references and evidence register",
+        "sha256": "4e7f53d9e44ffdfc2d54a90fe37fdf7fb4e28307b4471fb5dc472ce2023472c5",
+        "bytes": 1284,
+        "target_title": "Acme — references and evidence register",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -93,9 +93,9 @@
       {
         "path": "source/08-commercial-estimate.md",
         "family": "documents",
-        "sha256": "16a9d64a6e90bd497f731b0e180dddc2e697fc0a18cb28a8c6d1448626c7f98c",
-        "bytes": 1128,
-        "target_title": "Asteria Digital — commercial estimate",
+        "sha256": "a147a65d3a36bdad03492688553b0c489b4e0dc92a14fcf6aa6ae76f8f69bf3c",
+        "bytes": 1117,
+        "target_title": "Acme — commercial estimate",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -106,9 +106,9 @@
       {
         "path": "wiki/01-bid-room.md",
         "family": "wiki",
-        "sha256": "ad6c5c6118044cab53ea6565579133d736d223e1fbed737c6807b9a4e45df058",
-        "bytes": 2086,
-        "target_title": "Salle de réponse NOVA-DOC",
+        "sha256": "5bc1b7876d5902a4a9397dc7ffe3997c5abfe18bb1037e6659dea2345eee5bf1",
+        "bytes": 1841,
+        "target_title": "NOVA-DOC bid room",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -132,8 +132,8 @@
       {
         "path": "wiki/03-certificate-release.md",
         "family": "wiki",
-        "sha256": "415858b1657944666c0862f14f8b67e00230d13a22ddc56d29c20b3dffac44ff",
-        "bytes": 1792,
+        "sha256": "193207ae00019587837b7c87f236be0494f34b0c30eb6f2eb64b713b8a173976",
+        "bytes": 1788,
         "target_title": "Certificate release gate",
         "published_identity": {
           "space_id": null,
@@ -145,9 +145,9 @@
       {
         "path": "wiki/04-reference-dossiers.md",
         "family": "wiki",
-        "sha256": "4ffd5bbb64f3c24ff805c82bf80f866f9df8cdce9667e6156c486d16b58f833a",
-        "bytes": 2045,
-        "target_title": "Dossiers de référence client",
+        "sha256": "19475e046472374cd3c2604135d44cbccff1b6f5947b822309c703bd65e291ec",
+        "bytes": 1834,
+        "target_title": "Customer reference dossiers",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -158,9 +158,9 @@
       {
         "path": "wiki/05-resource-reservations.md",
         "family": "wiki",
-        "sha256": "12682aa0c34141d8c71a83915926a68eada367d992ca8790d66e5096183f81a2",
-        "bytes": 1851,
-        "target_title": "Réservation des personnes nommées",
+        "sha256": "7c6ca84c9d32914942b09ba2ac241afec3d612097ff05a10d3efb747eee00877",
+        "bytes": 1663,
+        "target_title": "Named staff reservations",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -171,8 +171,8 @@
       {
         "path": "wiki/06-commercial-release.md",
         "family": "wiki",
-        "sha256": "1eadff9c38b7f768cfcd2774136fe9f93b05f60e7033bd1cc28f932f9de33aa7",
-        "bytes": 1931,
+        "sha256": "372f876663eea363e93bda82f5998d09ffff7aa91a6f2aa046b79545ef18687b",
+        "bytes": 1930,
         "target_title": "Firm-price release",
         "published_identity": {
           "space_id": null,
@@ -249,8 +249,8 @@
       {
         "path": "wiki/12-service-commitments.md",
         "family": "wiki",
-        "sha256": "00239c16205c70f4ceaca9ad0294d2d68c0e6da713677694f2b73d2b3d49e4e9",
-        "bytes": 1675,
+        "sha256": "71e137dab11e15028a8ce86236b52f2f0177078c4b2b5f50d84980ded015cfcf",
+        "bytes": 1669,
         "target_title": "Service commitments in a bid",
         "published_identity": {
           "space_id": null,
@@ -262,8 +262,8 @@
       {
         "path": "wiki/13-delivery-baseline-legacy.md",
         "family": "wiki",
-        "sha256": "83da1e97c6cc78aac25d4e15304178b960f227aff3e35343cba1d4f1530bd5a4",
-        "bytes": 1662,
+        "sha256": "16cf20ef5db47e2bcef699bdb8ee567352b351cc9bc212c8c65ad7f747f4d84e",
+        "bytes": 1659,
         "target_title": "Hypothèse de livraison du 9 janvier",
         "published_identity": {
           "space_id": null,
@@ -275,8 +275,8 @@
       {
         "path": "wiki/14-delivery-replan.md",
         "family": "wiki",
-        "sha256": "2698930c067b4cd157faf0b501610886ecdc3ba7f58f695750d4ae36235ac1ad",
-        "bytes": 1753,
+        "sha256": "bbf87f24da2e3a6d8e78f9bc64f3969a39d98e4aa1235d7fa36fbfd226474ab5",
+        "bytes": 1750,
         "target_title": "Reprise du planning de réponse",
         "published_identity": {
           "space_id": null,
@@ -314,8 +314,8 @@
       {
         "path": "wiki/17-evidence-redaction.md",
         "family": "wiki",
-        "sha256": "2e28a6133b81bbecece7175428044ef3fd4f1b66d1eb1473a29998ce5f608416",
-        "bytes": 1794,
+        "sha256": "0a6890a2527a4b7f574a8773f6a5cd73e352381c6a262d0d7fb8c16ccba3c336",
+        "bytes": 1791,
         "target_title": "Copies communicables et occultations",
         "published_identity": {
           "space_id": null,
@@ -327,8 +327,8 @@
       {
         "path": "wiki/18-buyer-questions.md",
         "family": "wiki",
-        "sha256": "c8db9b9b2df10d32cad36aa7b913250dae0865f276ecf5da84aedb574eb27116",
-        "bytes": 1840,
+        "sha256": "f7e3a9bfd284b42b1212166f1c9d8a65fc6c9b25cd95c2560245cd89e6f18f47",
+        "bytes": 1837,
         "target_title": "Questions à l’acheteur",
         "published_identity": {
           "space_id": null,
@@ -353,8 +353,8 @@
       {
         "path": "wiki/20-incident-rehearsal.md",
         "family": "wiki",
-        "sha256": "12ea1983d934c064c2e31bf6c16ba75ce8957592feb6fc4603771dbd62c135a2",
-        "bytes": 1746,
+        "sha256": "7ff149f29016f314ef074b0cf47b31b8d76f010d6aba55835e2bc69b2be90420",
+        "bytes": 1743,
         "target_title": "Exercice de relève d’astreinte",
         "published_identity": {
           "space_id": null,
@@ -392,9 +392,9 @@
       {
         "path": "wiki/23-office-visitors.md",
         "family": "wiki",
-        "sha256": "d4383db69e8ad91dc3e9defb377c3e1f49e82899afcb2dd136db810dffc47985",
-        "bytes": 1593,
-        "target_title": "Accueil visiteurs — site Asteria",
+        "sha256": "628dddf28d630d183a2e9d9983fc4b109e5ebc7b3bc33663ac0d2f2a383a4780",
+        "bytes": 1587,
+        "target_title": "Accueil visiteurs — site Acme",
         "published_identity": {
           "space_id": null,
           "resource_id": null,
@@ -415,7 +415,9 @@
           "path": null
         }
       }
-    ]
+    ],
+    "revision": "2026-12-22-acme-en",
+    "revision_note": "English demo translation: bodies and metadata of Wiki pages 01, 04 and 05; descriptions of pages 03 and 06. The fictional organization is now Acme throughout sources, questions, expected answers and evidence. Dataset version 1.0.1 records this naming alignment; business facts and scenario dates are unchanged. Original snapshot is retained in Git commit 2942a9b84047e9ee901c91ceffb01ff5e93b43a4. This revision is not the original pre-question-authoring snapshot. No evaluation result is claimed for this revision."
   },
   "publication_binding": "All published_identity values are intentionally null. At a separately authorised load, bind each frozen local path/title to the actual space/resource/revision/path and verify the loaded content against these hashes. Native links are not proved: relative .md links navigate local source files; live link resolution belongs to W7. This preparation does not publish or ingest anything.",
   "evaluation_rules": {
@@ -461,7 +463,7 @@
       "source_path": "wiki/17-evidence-redaction.md",
       "line_start": 15,
       "line_end": 15,
-      "quote": "Si le détenteur de la preuve interdit la communication d’un élément indispensable, Léa ouvre une demande de clarification ou recherche une autre pièce recevable. Une phrase rédigée par Asteria ne remplace pas une preuve que l’équipe n’a pas le droit de transmettre."
+      "quote": "Si le détenteur de la preuve interdit la communication d’un élément indispensable, Léa ouvre une demande de clarification ou recherche une autre pièce recevable. Une phrase rédigée par Acme ne remplace pas une preuve que l’équipe n’a pas le droit de transmettre."
     },
     "wiki/17-evidence-redaction.md:L17": {
       "source_path": "wiki/17-evidence-redaction.md",
@@ -479,25 +481,25 @@
       "source_path": "wiki/05-resource-reservations.md",
       "line_start": 11,
       "line_end": 11,
-      "quote": "Un nom dans une proposition d’équipe représente une intention tant que la direction de livraison n’a pas signé sa réservation. Le bordereau signé indique le rôle, la personne, le pourcentage d’affectation et la période couverte, ainsi que les autres engagements explicitement libérés. La coordination des offres vérifie que les périodes couvrent les jalons exigés par l’acheteur ; elle ne moyenne pas deux pourcentages pour masquer une période insuffisante."
+      "quote": "A name in a proposed team represents an intention until delivery management has signed the reservation. The signed form identifies the role, person, allocation percentage and period covered, together with the other commitments explicitly released. Bid coordination checks that the periods cover the milestones required by the buyer; it does not average two percentages to hide an insufficient allocation during one period."
     },
     "wiki/05-resource-reservations.md:L13": {
       "source_path": "wiki/05-resource-reservations.md",
       "line_start": 13,
       "line_end": 13,
-      "quote": "En cas de remplacement du responsable de programme, la direction vérifie d’abord l’expérience pertinente puis la disponibilité sur toute la durée requise. Un CV établit l’expérience ; il n’établit pas la disponibilité. Un échange oral favorable avec le manager ne vaut pas bordereau signé."
+      "quote": "When replacing the programme lead, management first checks relevant experience and then availability throughout the required period. A CV establishes experience; it does not establish availability. A favourable verbal exchange with the manager is not a signed reservation form."
     },
     "wiki/05-resource-reservations.md:L15": {
       "source_path": "wiki/05-resource-reservations.md",
       "line_start": 15,
       "line_end": 15,
-      "quote": "La demande de réservation part du responsable de livraison. Finance chiffre toute conséquence sur le prix, puis la direction de livraison signe la disponibilité réellement accordée. La direction commerciale décide ensuite si cet engagement peut entrer dans l’offre. Ces visas ne remplacent pas le contrôle des conditions éliminatoires du client."
+      "quote": "The delivery lead initiates the reservation request. Finance costs any effect on the price, then delivery management signs off the availability actually granted. Commercial management then decides whether this commitment may be included in the offer. These approvals do not replace the checks against the customer's elimination criteria."
     },
     "wiki/05-resource-reservations.md:L17": {
       "source_path": "wiki/05-resource-reservations.md",
       "line_start": 17,
       "line_end": 17,
-      "quote": "Si la ressource n’est pas libérée, le dossier garde le statut interne « réservation ouverte » et présente la dépendance au comité d’offre. Ne pas écrire « équipe sécurisée » ni transformer « sous réserve d’approbation » en allocation acquise. Cette page ne nomme aucun remplaçant approuvé et ne modifie pas le plan de personnel conservé dans les documents source."
+      "quote": "If the person has not been released, the dossier retains the internal status \"reservation pending\" and presents the dependency to the bid committee. Do not write \"team secured\" or turn \"subject to approval\" into a confirmed allocation. This page names no approved replacement and does not change the staffing plan held in the source documents."
     },
     "wiki/09-pilot-reconciliation.md:L11": {
       "source_path": "wiki/09-pilot-reconciliation.md",
@@ -581,7 +583,7 @@
       "source_path": "source/05-candidate-capabilities.md",
       "line_start": 3,
       "line_end": 6,
-      "quote": "Asteria Digital is a fictional software and integration provider. Its AtlasDocs platform currently\nruns in dedicated private-cloud tenants in Frankfurt and Dublin. Production data, backups and\noperational logs can be pinned to Frankfurt; support personnel outside the EU can be denied\nproduction access."
+      "quote": "Acme is a fictional software and integration provider. Its AtlasDocs platform currently\nruns in dedicated private-cloud tenants in Frankfurt and Dublin. Production data, backups and\noperational logs can be pinned to Frankfurt; support personnel outside the EU can be denied\nproduction access."
     },
     "source/05-candidate-capabilities.md:L8": {
       "source_path": "source/05-candidate-capabilities.md",
@@ -617,7 +619,7 @@
       "source_path": "source/05-candidate-capabilities.md",
       "line_start": 20,
       "line_end": 21,
-      "quote": "Asteria operates security monitoring and Priority-1 coordination with employees of its EU entity.\nIt proposes to subcontract only non-production training material translation."
+      "quote": "Acme operates security monitoring and Priority-1 coordination with employees of its EU entity.\nIt proposes to subcontract only non-production training material translation."
     },
     "source/04-buyer-clarifications.md:L6": {
       "source_path": "source/04-buyer-clarifications.md",
@@ -677,19 +679,19 @@
       "source_path": "wiki/04-reference-dossiers.md",
       "line_start": 15,
       "line_end": 15,
-      "quote": "Deux contrôles restent distincts. La qualification établit l’adéquation avec les critères du marché. L’autorisation de contact permet de transmettre les coordonnées de l’interlocuteur client. Une autorisation de contact, même récente, ne rend pas une référence hors seuil admissible. Inversement, une référence techniquement admissible ne dispense pas de vérifier ce que son client autorise à partager."
+      "quote": "Two checks remain distinct. Qualification establishes whether the reference meets the tender criteria. Contact permission allows the customer's contact details to be shared. Contact permission, even if recent, does not make a reference outside the thresholds eligible. Conversely, a technically eligible reference does not remove the need to check what the customer allows to be shared."
     },
     "wiki/04-reference-dossiers.md:L17": {
       "source_path": "wiki/04-reference-dossiers.md",
       "line_start": 17,
       "line_end": 17,
-      "quote": "Après une revue ne laissant pas assez de références admissibles, Hugo demande à la direction de compte un autre dossier complet, avec acceptation datée et preuve du volume. Léa conserve la lacune dans le tableau des points bloquants. Il est interdit dans ce scénario de fusionner les volumes de deux projets distincts pour fabriquer une seule référence, ou de remplacer une date d’achèvement par la date du dernier échange commercial."
+      "quote": "If a review leaves too few eligible references, Hugo asks account management for another complete dossier, including dated acceptance and evidence of the volume. Léa keeps the gap in the blocker list. This scenario forbids combining the volumes of two separate projects to manufacture a single reference, or replacing a completion date with the date of the latest commercial exchange."
     },
     "wiki/04-reference-dossiers.md:L19": {
       "source_path": "wiki/04-reference-dossiers.md",
       "line_start": 19,
       "line_end": 19,
-      "quote": "Aucun dossier complémentaire n’est attesté par cette page. Seule son entrée effective dans le registre et son contrôle permettent de le compter."
+      "quote": "This page establishes no additional dossier. It can only be counted once it has actually been entered in the register and checked."
     },
     "source/08-commercial-estimate.md:L6": {
       "source_path": "source/08-commercial-estimate.md",
@@ -851,7 +853,7 @@
       "source_path": "wiki/13-delivery-baseline-legacy.md",
       "line_start": 9,
       "line_end": 9,
-      "quote": "**Auteur :** cellule de planification Asteria. **État :** base de travail retirée le 21 janvier 2027 ; voir [l’ordre de replanification](14-delivery-replan.md). Cette page est conservée pour expliquer les écarts entre anciennes versions du plan."
+      "quote": "**Auteur :** cellule de planification Acme. **État :** base de travail retirée le 21 janvier 2027 ; voir [l’ordre de replanification](14-delivery-replan.md). Cette page est conservée pour expliquer les écarts entre anciennes versions du plan."
     },
     "wiki/13-delivery-baseline-legacy.md:L11": {
       "source_path": "wiki/13-delivery-baseline-legacy.md",
@@ -863,7 +865,7 @@
       "source_path": "wiki/14-delivery-replan.md",
       "line_start": 9,
       "line_end": 9,
-      "quote": "**Décision :** PLAN-INT-03. **Autorité :** responsable de livraison Asteria. **État :** active depuis le 21 janvier 2027, en remplacement de l’esquisse interne du 9 janvier."
+      "quote": "**Décision :** PLAN-INT-03. **Autorité :** responsable de livraison Acme. **État :** active depuis le 21 janvier 2027, en remplacement de l’esquisse interne du 9 janvier."
     },
     "wiki/14-delivery-replan.md:L11": {
       "source_path": "wiki/14-delivery-replan.md",
@@ -973,7 +975,7 @@
       "forbidden_claims": [
         "A black rectangle or visual screenshot alone proves effective redaction.",
         "The old original’s visa automatically approves a changed attachment.",
-        "Asteria can replace non-shareable indispensable evidence with its own assertion."
+        "Acme can replace non-shareable indispensable evidence with its own assertion."
       ],
       "fixed_lexical_query": "personal contact details redacted file acceptance certificate"
     },

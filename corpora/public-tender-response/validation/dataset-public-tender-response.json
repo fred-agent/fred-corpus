@@ -1,6 +1,6 @@
 {
   "name": "Public Tender Response — validation set",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Dimitri Tombroff",
   "cases": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "external_id": "tender-2",
-      "input": "Which elimination conditions does Asteria fail on the evidence currently available? Do not count unapproved plans as completed evidence.",
+      "input": "Which elimination conditions does Acme fail on the evidence currently available? Do not count unapproved plans as completed evidence.",
       "expected_output": "Four current elimination blockers: the ISO 27001 certificate expires before submission and its renewal is not issued; only Northbridge is a qualifying reference, so a second is missing; named programme lead Sophie Martin has six rather than eight years, while alternate Karim is not committed at the required 80%; and the clarified 2.8-million-document firm estimate is EUR 1,832,000, EUR 32,000 above the ceiling."
     },
     {

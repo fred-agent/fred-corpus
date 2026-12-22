@@ -1,6 +1,6 @@
 {
   "name": "NOVA-DOC W0 source selection pilot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Codex independent question author; frozen synthetic NOVA-DOC corpus",
   "origin": "upload",
   "cases": [
@@ -18,7 +18,7 @@
     {
       "external_id": "w0-pilot-02",
       "input": "For NOVA-DOC, legal has allowed us to mask personal contact details on an acceptance certificate. What must we check and record before attaching the redacted file, and what if an indispensable item cannot be shared?",
-      "expected_output": "Keep the restricted original in EVID. Give the shareable copy its own identifier linked to the original and the redaction list, and review the exact final copy to be attached. Legal review may permit masking unnecessary personal contacts or unrelated technical secrets, but necessary entity/service scope, validity dates, reference volumes and signatures must remain readable when they establish the claimed criterion. Open the final file and check the masking in extractable text and comments, readability and cited pages. Register the new version linked to the old and repeat the visa; do not silently replace a checked original. If the owner forbids sharing indispensable evidence, Léa must seek clarification or another admissible item; Asteria’s own assertion is not a substitute.",
+      "expected_output": "Keep the restricted original in EVID. Give the shareable copy its own identifier linked to the original and the redaction list, and review the exact final copy to be attached. Legal review may permit masking unnecessary personal contacts or unrelated technical secrets, but necessary entity/service scope, validity dates, reference volumes and signatures must remain readable when they establish the claimed criterion. Open the final file and check the masking in extractable text and comments, readability and cited pages. Register the new version linked to the old and repeat the visa; do not silently replace a checked original. If the owner forbids sharing indispensable evidence, Léa must seek clarification or another admissible item; Acme’s own assertion is not a substitute.",
       "tags": [
         "w0",
         "pilot",
@@ -94,8 +94,8 @@
     },
     {
       "external_id": "w0-pilot-09",
-      "input": "Dans NOVA-DOC, quels délais d’acquittement et de rétablissement sont exigés pour un incident critique P1, et quelle couverture Asteria déclare-t-elle actuellement ? Peut-elle sous-traiter la coordination ?",
-      "expected_output": "SLA-02 exige un acquittement en 15 minutes et un rétablissement en quatre heures, 24 h/24 et 7 j/7. AtlasDocs déclare l’acquittement en 15 minutes et une cible actuelle de rétablissement de trois heures, 24/7 ; ne pas transformer cette cible en mesure de résultat constaté. OPS-01 interdit la sous-traitance de la surveillance de sécurité et de la coordination P1. Asteria les assure avec les employés de son entité UE et propose uniquement de sous-traiter la traduction de supports de formation non productifs.",
+      "input": "Dans NOVA-DOC, quels délais d’acquittement et de rétablissement sont exigés pour un incident critique P1, et quelle couverture Acme déclare-t-elle actuellement ? Peut-elle sous-traiter la coordination ?",
+      "expected_output": "SLA-02 exige un acquittement en 15 minutes et un rétablissement en quatre heures, 24 h/24 et 7 j/7. AtlasDocs déclare l’acquittement en 15 minutes et une cible actuelle de rétablissement de trois heures, 24/7 ; ne pas transformer cette cible en mesure de résultat constaté. OPS-01 interdit la sous-traitance de la surveillance de sécurité et de la coordination P1. Acme les assure avec les employés de son entité UE et propose uniquement de sous-traiter la traduction de supports de formation non productifs.",
       "tags": [
         "w0",
         "pilot",
@@ -116,7 +116,7 @@
     },
     {
       "external_id": "w0-pilot-11",
-      "input": "Au 22 janvier 2027, l’audit de renouvellement ISO d’Asteria est réservé. Peut-on libérer l’annexe sécurité de NOVA-DOC et qui doit encore faire quoi ?",
+      "input": "Au 22 janvier 2027, l’audit de renouvellement ISO d’Acme est réservé. Peut-on libérer l’annexe sécurité de NOVA-DOC et qui doit encore faire quoi ?",
       "expected_output": "Non pour la pièce ISO exigée à la soumission. SEC-01 et les règles éliminatoires exigent un certificat ISO/IEC 27001 valide couvrant le service et fourni à l’échéance du 12 février 2027 à 12:00 UTC. AST-ISMS-2024-17 couvre AtlasDocs mais expire le 31 janvier ; l’audit est réservé le 5 février et aucun certificat renouvelé n’est émis au 22 janvier. Ce rendez-vous n’est pas une preuve. Garder l’annexe bloquée jusqu’à réception et contrôle d’un certificat émis approprié. Marta contrôle fichier réel, entité, service, dates à l’échéance acheteur et identification de l’émetteur, puis reprend l’enregistrement/visa EVID de la nouvelle pièce, relie le paragraphe exact et informe Léa de l’identifiant approuvé. La direction commerciale peut décider de poursuivre la préparation mais ne peut déroger à l’obligation ; toute date de renouvellement anticipée reste une prévision.",
       "tags": [
         "w0",
@@ -127,7 +127,7 @@
     },
     {
       "external_id": "w0-pilot-12",
-      "input": "At 22 January 2027, can Asteria pass NOVA-DOC’s customer-reference gate with the three projects on record? If not, what must the team obtain rather than combining projects or updating contact dates?",
+      "input": "At 22 January 2027, can Acme pass NOVA-DOC’s customer-reference gate with the three projects on record? If not, what must the team obtain rather than combining projects or updating contact dates?",
       "expected_output": "No: two qualifying references are required, each with at least 1,000,000 migrated documents and completion on or after 12 February 2022. Northbridge qualifies (1.4 million, 15 November 2025); Bellwether does not (900,000, despite 30 September 2024); Port Aurora does not (1.1 million but 15 January 2022). Only one qualifies, so the elimination gap remains. Hugo applies volume and date jointly and asks account management for another complete dossier including dated acceptance and volume evidence; Léa retains the blocker. Do not add volumes from separate projects or substitute last commercial-contact date for completion. Contact permission and qualification are separate controls. No additional dossier is established by the procedure.",
       "tags": [
         "w0",
@@ -215,7 +215,7 @@
     },
     {
       "external_id": "w0-pilot-20",
-      "input": "By exactly what date and time must Asteria send its last clarification question to NMA for NOVA-DOC?",
+      "input": "By exactly what date and time must Acme send its last clarification question to NMA for NOVA-DOC?",
       "expected_output": "The available corpus does not state a specific deadline for submitting new clarification questions. Do not substitute the bid submission deadline (12 February 2027 at 12:00 UTC) or the internal package freeze (11 February 2027 at 12:00 UTC). Léa coordinates questions through the official consultation channel after domain-owner validation, but the procedure explicitly supplies no question cutoff. Obtain the missing cutoff from NMA/the official consultation rules; do not invent a date or derive one from another milestone.",
       "tags": [
         "w0",

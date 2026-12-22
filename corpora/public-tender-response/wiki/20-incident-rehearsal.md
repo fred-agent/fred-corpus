@@ -6,7 +6,7 @@ tags: ["operations", "exercise", "P1"]
 
 # Exercice de relève d’astreinte
 
-**Autorité :** responsable d’exploitation Asteria. **État :** consigne d’exercice, révisée le 21 janvier 2027.
+**Autorité :** responsable d’exploitation Acme. **État :** consigne d’exercice, révisée le 21 janvier 2027.
 
 Chaque jeudi à 09:00 UTC, l’équipe d’exploitation peut jouer un incident fictif de priorité 1 dans l’environnement d’exercice. L’animateur annonce « EXERCICE » au début et à la fin. Le chronomètre de l’exercice démarre à l’injection de l’alerte dans ce seul environnement. L’objectif pédagogique est d’établir une première coordination en dix minutes ; ce nombre n’est pas le délai contractuel d’acquittement d’un client.
 

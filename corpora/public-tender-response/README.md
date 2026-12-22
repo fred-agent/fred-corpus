@@ -1,13 +1,16 @@
 # Public Tender Response
 
 Fictional NOVA-DOC tender-response corpus: buyer requirements and supplier evidence in
-`source/`, complemented by internal Asteria procedures and decisions in `wiki/`.
+`source/`, complemented by internal Acme procedures and decisions in `wiki/`.
 The scenario is fixed at **22 January 2027**, regardless of the execution date.
 
 ## Content and intended use
 
 - `source/`: documentary evidence. The W0 pilot uses the seven Markdown documents
   below; the staffing CSV remains available for other workflows, outside W0.
+- `organization/` and `team/`: short English introductions and working practices for
+  the [manual bid journey](../../use-cases/collaborative-bid-process/README.md).
+  These fictional additions are outside the frozen W0 pilot and its evidence manifest.
 - `wiki/`: 24 distinct French/English pages authored for the W0 pilot. They describe
   fictional internal practices, with dated authority, scope and active or superseded
   decisions in the body. Native Fred headers contain `type`, `description` and `tags`.
@@ -69,19 +72,36 @@ readiness and reconciliation, retention decisions, delivery replanning, security
 accessibility and submission. Demo, training, incident-exercise and visitor pages
 supply distinct adjacent contexts rather than copies of tender answers.
 
+The [manual bid demo](../../use-cases/collaborative-bid-process/README.md#english-demo-material)
+starts with short organization/team documents and the eight project source files. Seven
+English Wiki pages remain available for a later detailed exercise. On 22 December 2026,
+pages 01, 04 and 05 were translated
+from French, and the French descriptions in pages 03 and 06 were translated. Business facts,
+authorities and scenario dates are unchanged. The evidence manifest identifies the revised
+source snapshot and updates its titles, passages and hashes. Dataset version 1.0.1
+also aligns the fictional organization name to Acme in sources,
+questions and expected answers. Questions remain bilingual; comparisons with the original
+snapshot must account for the language and naming changes. No previous evaluation result carries over automatically.
+
 ## Provenance and rights
 
 The pre-existing source files identify the organisations, people, projects and
 identifiers as fictional. Their authorship and licensing were not independently
 verified during W0 preparation; no redistribution licence for them is inferred
-from the word “synthetic”. Their content is reused without changes.
+from the word “synthetic”. Their business facts are retained; the fictional supplier
+name is aligned to Acme as described above.
 
 The 24 Wiki pages were newly authored by the Codex assistant on 23 November 2026
 for this requested synthetic evaluation scenario, using the pre-existing tender
-prose as context. They are invented internal practices, not actual Asteria, Thales,
+prose as context. They are invented internal practices, not actual Acme, Thales,
 NMA or Fred company policies, and contain no imported private company material.
 They do not claim scientific benchmark provenance or a third-party licence.
 Confirm applicable rights before redistributing the assembled corpus.
+
+The three documents in `organization/` and `team/` were authored by the Codex assistant
+on 22 December 2026 for the manual three-person demo. They describe the same fictional
+company and add simple internal working practices, without supplying new tender evidence
+or changing the frozen pilot sources.
 
 For the broader deliverable-production workflow, see the existing
 [end-to-end scenario](../../use-cases/reliable-tender-work-completion/).
