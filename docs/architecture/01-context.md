@@ -36,7 +36,9 @@ would leak the answer keys and invalidate the exercise.
 | `corpora/<name>/templates/` | Input templates for artifact creation | Hand to the agent when the scenario requires them |
 | `corpora/<name>/demo/` | Presenter scripts | Keep outside the agent's knowledge |
 | [`prompts/`](../../prompts/) | Reusable instructions | Apply deliberately to the chosen agent |
-| [`use-cases/`](../../use-cases/README.md) | Complete workflows and their rubrics | Follow the scenario's setup and acceptance steps |
+| [`acme/`](../../acme/README.md) | Complete organization, team and project journey | Follow its single setup guide; import only the named `documents/` or `wiki/` directory |
+| `acme/**/agents/` and `acme/**/processes/` | Assistant instructions and process prompt | Apply through the relevant editor, not as knowledge |
+| `acme/validation/` | Manual rubric, datasets, evidence and evaluation variants | Give to the evaluator or reviewer only |
 
 The same corpus can serve any team. The deployed Fred space determines access; this repository
 contains no team credentials or deployment configuration. Reading files locally needs no Fred

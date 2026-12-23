@@ -6,8 +6,8 @@ grounded, create real files, verify them and ask for a human decision at the rig
 
 ## Knowledge Base
 
-Ingest every file from `../../corpora/public-tender-response/source/` into one Knowledge Base. Do
-not ingest `validation/`, because it contains the answer key.
+Ingest every file from [NOVA-DOC project documents](../../teams/bid/projects/nova-doc-2027/documents/) into one Knowledge Base. Do
+not ingest `acme/validation/`, because it contains answer keys and review instructions.
 
 ## Run
 
@@ -33,3 +33,5 @@ also creating a binary Office-generation project. Real XLSX/DOCX generation is a
 The scenario is intentionally allowed to fail on today's implementation. A failure is evidence,
 not a reason to edit the sources or prompt after a run. Fixes should be compared against the same
 versioned scenario.
+
+[Acme validation](../README.md) · [Shared Acme setup](../../README.md)

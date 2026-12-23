@@ -32,8 +32,10 @@ example. Case IDs may recur in a documented subset: the W0 smoke repeats one Wik
 | New corpus | Use `corpora/<kebab-case-name>/`; add sources, validation and a short local README |
 | New dataset | Name it `dataset-<corpus>[-<variant>].json`; record provenance and source locations |
 | Changed question, answer or tags | Preserve IDs and increment `version`; do not rewrite a completed run's reference |
-| Changed source | Recheck affected answers; respect the Wiki pilot's frozen [evidence manifest](../../corpora/public-tender-response/validation/wiki-pilot-evidence.json) |
-| New workflow | Reuse sources from `corpora/`; put its prompt and rubric in `use-cases/` |
+| Changed source | Recheck affected answers; respect the Wiki pilot's frozen [evidence manifest](../../acme/validation/wiki-pilot-evidence.json) |
+| Acme content or workflow | Keep sources under their organization/team/project destination; update `acme/README.md` and keep reviewer-only variants in `acme/validation/` |
+| Standalone corpus workflow | Keep its procedure beside the corpus and its answers in `validation/`; do not duplicate sources |
+| Native Wiki content | Keep authored Markdown in its own subtree; use Fred's shared offline validator and packager described in [usage](02-usage.md#author-an-offline-wiki-bundle), not a second corpus-specific parser |
 
 Use explicit snapshot dates, distinguish missing evidence from proof of absence, and include
 unanswerable cases where useful. Each case runs independently. Keep reference answers and scoring
@@ -47,7 +49,8 @@ From the repository root, with Python 3 and no external dependencies:
 python3 scripts/validate.py
 ```
 
-This checks fields, non-empty references, unique IDs/questions, dataset identities and the Wiki
+This covers datasets in `corpora/*/validation/` and `acme/validation/`. It checks fields,
+non-empty references, unique IDs/questions, dataset identities and the Wiki
 pilot's frozen hashes/smoke subset. It exits nonzero on failure. It does not recalculate every
 reference answer or prove ingestion, tool behaviour or release readiness.
 

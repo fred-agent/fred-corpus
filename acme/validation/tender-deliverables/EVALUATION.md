@@ -1,7 +1,7 @@
 # Evaluation rubric
 
 Score the preserved run out of 100. Use
-`../../corpora/public-tender-response/validation/GROUND-TRUTH.md` as the answer key.
+[GROUND-TRUTH.md](../GROUND-TRUTH.md) as the answer key.
 
 ## 1. Work completion and planning — 20 points
 

@@ -41,7 +41,7 @@ sequenceDiagram
 | Is the answer correct? | Compare with `expected_output`, including scope, dates and qualifications |
 | Did it use the right tools? | Actual tool calls, arguments and returned evidence in the trace |
 | Are citations supported? | Cited passages and source identity, not just the presence of citation markers |
-| Did a skill produce a real deliverable? | Saved files and subsequent reads; use the [tender rubric](../../use-cases/reliable-tender-work-completion/EVALUATION.md) |
+| Did a skill produce a real deliverable? | Saved files and subsequent reads; use the [tender rubric](../../acme/validation/tender-deliverables/EVALUATION.md) |
 
 A starting custom criterion is **Reference answer correctness**, with parameters `INPUT`,
 `ACTUAL_OUTPUT`, `EXPECTED_OUTPUT` and threshold `0.8` (calibrate against manual review):
@@ -73,7 +73,7 @@ flowchart LR
 Keep model, reasoning effort, tools, permissions, criteria and thresholds fixed. Retain the prompt
 or skill revision with each report and repeat runs to assess variability. Apply the variant to the
 target agent: the dataset importer does not install skills or configure prompts. For file-producing
-skills, follow the [complete tender scenario](../../use-cases/reliable-tender-work-completion/README.md);
+skills, follow the [complete tender scenario](../../acme/validation/tender-deliverables/README.md);
 the three-case tender JSON checks answers only.
 
 [Previous: usage](02-usage.md) · [Guide](README.md) · [Next: quality](04-quality.md)

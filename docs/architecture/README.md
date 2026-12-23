@@ -16,6 +16,6 @@ Read directly on GitHub; the diagrams need no local installation.
 Corpus READMEs hold local setup, provenance and traps. The chapters above own the common workflow.
 For longer demonstrations, use the [industry](../../corpora/industry-ops/demo/DEMO-SCRIPT.md)
 and [maritime](../../corpora/warfare/demo/DEMO-SCRIPT.md) scripts or the
-[tender deliverables scenario](../../use-cases/reliable-tender-work-completion/README.md).
+[tender deliverables scenario](../../acme/validation/tender-deliverables/README.md).
 
 [Repository home](../../README.md)

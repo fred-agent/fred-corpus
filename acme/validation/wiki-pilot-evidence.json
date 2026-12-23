@@ -8,12 +8,12 @@
   "source_snapshot": {
     "algorithm": "sha256",
     "source_families": {
-      "documents": "Seven source/*.md prose documents only; source/*.csv is excluded.",
-      "wiki": "Twenty-four wiki/*.md pages."
+      "documents": "Seven teams/bid/projects/nova-doc-2027/documents/*.md prose documents only; teams/bid/projects/nova-doc-2027/documents/*.csv is excluded.",
+      "wiki": "Twenty-four teams/bid/projects/nova-doc-2027/wiki/*.md pages."
     },
     "files": [
       {
-        "path": "source/01-consultation-overview.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md",
         "family": "documents",
         "sha256": "9c2c9c9c735d92747139ec52057dce0ba413426a7b2e30afc2d1c0fb1f348eb2",
         "bytes": 1400,
@@ -26,7 +26,7 @@
         }
       },
       {
-        "path": "source/02-technical-requirements.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md",
         "family": "documents",
         "sha256": "1ade90299e469a680d7fe4c25300ab8a2035a0fa8f3aae994bb06cfb01a495a2",
         "bytes": 2226,
@@ -39,7 +39,7 @@
         }
       },
       {
-        "path": "source/03-evaluation-and-elimination.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
         "family": "documents",
         "sha256": "fc7d2cbdf14675ab34d913e3d85d78166906f4becc3f6939dba100761034a659",
         "bytes": 1248,
@@ -52,7 +52,7 @@
         }
       },
       {
-        "path": "source/04-buyer-clarifications.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md",
         "family": "documents",
         "sha256": "9d70661555d5146c40121587da44799c3df26beb6915d0c6aa323d0dc6b8af71",
         "bytes": 1252,
@@ -65,7 +65,7 @@
         }
       },
       {
-        "path": "source/05-candidate-capabilities.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
         "family": "documents",
         "sha256": "e1170d3a5f02481b50d4b90c811a8be128ab67b9f7d612c5a7403fe805ea1c70",
         "bytes": 1520,
@@ -78,7 +78,7 @@
         }
       },
       {
-        "path": "source/06-references-and-evidence.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md",
         "family": "documents",
         "sha256": "4e7f53d9e44ffdfc2d54a90fe37fdf7fb4e28307b4471fb5dc472ce2023472c5",
         "bytes": 1284,
@@ -91,7 +91,7 @@
         }
       },
       {
-        "path": "source/08-commercial-estimate.md",
+        "path": "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md",
         "family": "documents",
         "sha256": "a147a65d3a36bdad03492688553b0c489b4e0dc92a14fcf6aa6ae76f8f69bf3c",
         "bytes": 1117,
@@ -104,7 +104,7 @@
         }
       },
       {
-        "path": "wiki/01-bid-room.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/01-bid-room.md",
         "family": "wiki",
         "sha256": "5bc1b7876d5902a4a9397dc7ffe3997c5abfe18bb1037e6659dea2345eee5bf1",
         "bytes": 1841,
@@ -117,7 +117,7 @@
         }
       },
       {
-        "path": "wiki/02-evidence-intake.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
         "family": "wiki",
         "sha256": "f449332ac3277e55ed13964c80e6fadf7e0e14e1b797fa8900665d096966bcd6",
         "bytes": 1990,
@@ -130,7 +130,7 @@
         }
       },
       {
-        "path": "wiki/03-certificate-release.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md",
         "family": "wiki",
         "sha256": "193207ae00019587837b7c87f236be0494f34b0c30eb6f2eb64b713b8a173976",
         "bytes": 1788,
@@ -143,7 +143,7 @@
         }
       },
       {
-        "path": "wiki/04-reference-dossiers.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md",
         "family": "wiki",
         "sha256": "19475e046472374cd3c2604135d44cbccff1b6f5947b822309c703bd65e291ec",
         "bytes": 1834,
@@ -156,7 +156,7 @@
         }
       },
       {
-        "path": "wiki/05-resource-reservations.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md",
         "family": "wiki",
         "sha256": "7c6ca84c9d32914942b09ba2ac241afec3d612097ff05a10d3efb747eee00877",
         "bytes": 1663,
@@ -169,7 +169,7 @@
         }
       },
       {
-        "path": "wiki/06-commercial-release.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
         "family": "wiki",
         "sha256": "372f876663eea363e93bda82f5998d09ffff7aa91a6f2aa046b79545ef18687b",
         "bytes": 1930,
@@ -182,7 +182,7 @@
         }
       },
       {
-        "path": "wiki/07-migration-readiness.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md",
         "family": "wiki",
         "sha256": "48239c3d43ac8f1e0e08b15069e81cccad43bc81ca929b7b1db4a250543d106d",
         "bytes": 1900,
@@ -195,7 +195,7 @@
         }
       },
       {
-        "path": "wiki/08-metadata-mapping.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md",
         "family": "wiki",
         "sha256": "f2085ddbc01375d57b84a3455e7870094a95ff5a4dbe121b8574304cea01d934",
         "bytes": 1866,
@@ -208,7 +208,7 @@
         }
       },
       {
-        "path": "wiki/09-pilot-reconciliation.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
         "family": "wiki",
         "sha256": "f6d412ac754840803847b7e59a78e2926b66673edbce172be199b3c6301e76c4",
         "bytes": 1973,
@@ -221,7 +221,7 @@
         }
       },
       {
-        "path": "wiki/10-retention-legacy.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md",
         "family": "wiki",
         "sha256": "a88a240f36d5cdd8fa2433e95fe198bbfd6e2cde382163555ef5c1349b8a899d",
         "bytes": 1509,
@@ -234,7 +234,7 @@
         }
       },
       {
-        "path": "wiki/11-retention-current.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
         "family": "wiki",
         "sha256": "335a18f3ab3c0b25b0c095746c93dd908d583d601a3080d9c5f31002f29e822c",
         "bytes": 1733,
@@ -247,7 +247,7 @@
         }
       },
       {
-        "path": "wiki/12-service-commitments.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/12-service-commitments.md",
         "family": "wiki",
         "sha256": "71e137dab11e15028a8ce86236b52f2f0177078c4b2b5f50d84980ded015cfcf",
         "bytes": 1669,
@@ -260,7 +260,7 @@
         }
       },
       {
-        "path": "wiki/13-delivery-baseline-legacy.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md",
         "family": "wiki",
         "sha256": "16cf20ef5db47e2bcef699bdb8ee567352b351cc9bc212c8c65ad7f747f4d84e",
         "bytes": 1659,
@@ -273,7 +273,7 @@
         }
       },
       {
-        "path": "wiki/14-delivery-replan.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
         "family": "wiki",
         "sha256": "bbf87f24da2e3a6d8e78f9bc64f3969a39d98e4aa1235d7fa36fbfd226474ab5",
         "bytes": 1750,
@@ -286,7 +286,7 @@
         }
       },
       {
-        "path": "wiki/15-accessibility-triage.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md",
         "family": "wiki",
         "sha256": "81b9a647dae32689849afc3bc57ef18197f31c5380db5536cb9c7a42fff44e24",
         "bytes": 1714,
@@ -299,7 +299,7 @@
         }
       },
       {
-        "path": "wiki/16-security-handover.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md",
         "family": "wiki",
         "sha256": "463c24806d789be0eb4d78dc37b6a9d05e4f8a2c63044fff44c2eebd1cf7614b",
         "bytes": 1709,
@@ -312,7 +312,7 @@
         }
       },
       {
-        "path": "wiki/17-evidence-redaction.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md",
         "family": "wiki",
         "sha256": "0a6890a2527a4b7f574a8773f6a5cd73e352381c6a262d0d7fb8c16ccba3c336",
         "bytes": 1791,
@@ -325,7 +325,7 @@
         }
       },
       {
-        "path": "wiki/18-buyer-questions.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md",
         "family": "wiki",
         "sha256": "f7e3a9bfd284b42b1212166f1c9d8a65fc6c9b25cd95c2560245cd89e6f18f47",
         "bytes": 1837,
@@ -338,7 +338,7 @@
         }
       },
       {
-        "path": "wiki/19-submission-rehearsal.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md",
         "family": "wiki",
         "sha256": "25c083a64bdbd72e570a4c07bd1150331a8d2b1ad5af448e420fed9b63607cad",
         "bytes": 1702,
@@ -351,7 +351,7 @@
         }
       },
       {
-        "path": "wiki/20-incident-rehearsal.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/20-incident-rehearsal.md",
         "family": "wiki",
         "sha256": "7ff149f29016f314ef074b0cf47b31b8d76f010d6aba55835e2bc69b2be90420",
         "bytes": 1743,
@@ -364,7 +364,7 @@
         }
       },
       {
-        "path": "wiki/21-demo-workspace.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/21-demo-workspace.md",
         "family": "wiki",
         "sha256": "b4961fe073679a6fb4ea4d3f8ca789407fa436d8e6add66e1f82e4578d6151fa",
         "bytes": 1601,
@@ -377,7 +377,7 @@
         }
       },
       {
-        "path": "wiki/22-training-sandbox.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/22-training-sandbox.md",
         "family": "wiki",
         "sha256": "e08c172c3c4fbec7dc67d7b9eb254c44fde43ef24cf31c4a30040a9cc0f8219b",
         "bytes": 1644,
@@ -390,7 +390,7 @@
         }
       },
       {
-        "path": "wiki/23-office-visitors.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/23-office-visitors.md",
         "family": "wiki",
         "sha256": "628dddf28d630d183a2e9d9983fc4b109e5ebc7b3bc33663ac0d2f2a383a4780",
         "bytes": 1587,
@@ -403,7 +403,7 @@
         }
       },
       {
-        "path": "wiki/24-working-terms.md",
+        "path": "teams/bid/projects/nova-doc-2027/wiki/24-working-terms.md",
         "family": "wiki",
         "sha256": "8bc799babd0ce8ecd7512a3c40fc0caa1e39a265b15b6b810d8959bbbcd4eac2",
         "bytes": 1902,
@@ -419,7 +419,7 @@
     "revision": "2026-12-22-acme-en",
     "revision_note": "English demo translation: bodies and metadata of Wiki pages 01, 04 and 05; descriptions of pages 03 and 06. The fictional organization is now Acme throughout sources, questions, expected answers and evidence. Dataset version 1.0.1 records this naming alignment; business facts and scenario dates are unchanged. Original snapshot is retained in Git commit 2942a9b84047e9ee901c91ceffb01ff5e93b43a4. This revision is not the original pre-question-authoring snapshot. No evaluation result is claimed for this revision."
   },
-  "publication_binding": "All published_identity values are intentionally null. At a separately authorised load, bind each frozen local path/title to the actual space/resource/revision/path and verify the loaded content against these hashes. Native links are not proved: relative .md links navigate local source files; live link resolution belongs to W7. This preparation does not publish or ingest anything.",
+  "publication_binding": "All published_identity values are intentionally null. At a separately authorised load, bind each frozen local path/title to the actual space/reteams/bid/projects/nova-doc-2027/documents/revision/path and verify the loaded content against these hashes. Native links are not proved: relative .md links navigate local source files; live link resolution belongs to W7. This preparation does not publish or ingest anything.",
   "evaluation_rules": {
     "expected_claims": "The dataset expected_output is the sole normative required-answer text. Each case references it instead of duplicating claims. Accept semantically equivalent answers and alternative sufficient evidence; record any accepted alternative and its frozen passage.",
     "evidence": "sufficient_evidence_sets is an OR of AND sets of passage ids. A set covers the whole expected answer; absence of a listed passage is not automatically a failure if alternative evidence is sufficient. Trace inspection must distinguish search hits/excerpts from read contents and count evidence only when the necessary text was actually returned. Citation support must resolve against bound identity/revision and match the cited claim.",
@@ -429,500 +429,500 @@
     "inspection": "Inspect all 20 exported traces and answers manually using this manifest and the existing evaluator export. No new runner or threshold is specified. Keep this file and answer keys inaccessible to the tested agent; give only case input as its user question."
   },
   "passages": {
-    "wiki/02-evidence-intake.md:L13": {
-      "source_path": "wiki/02-evidence-intake.md",
+    "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Le contrôle commence lorsque le dossier complet est enregistré dans le registre EVID, et non lors du premier courriel. Le responsable de domaine dispose de deux jours ouvrés à compter de cet enregistrement pour donner son visa ou motiver un refus. Ici, un jour ouvré est un lundi à vendredi, hors jour de fermeture déclaré de l’équipe ; le jour d’enregistrement ne compte pas. La coordination conserve l’heure d’enregistrement et l’identité du contrôleur. Ce délai est interne et ne décale jamais une échéance de l’acheteur."
     },
-    "wiki/02-evidence-intake.md:L15": {
-      "source_path": "wiki/02-evidence-intake.md",
+    "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Un dossier incomplet reste « à compléter » sans démarrer ce délai. La demande de complément nomme la pièce manquante et son détenteur. Au visa, le contrôleur compare l’objet couvert avec la formulation réellement utilisée dans la réponse. Le visa atteste ce contrôle ; il ne transforme pas une intention en réalisation."
     },
-    "wiki/24-working-terms.md:L11": {
-      "source_path": "wiki/24-working-terms.md",
+    "teams/bid/projects/nova-doc-2027/wiki/24-working-terms.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/24-working-terms.md",
       "line_start": 11,
       "line_end": 19,
       "quote": "| Term | Meaning in this workspace |\n|---|---|\n| EVID | Identifier of a registered evidence item and its recorded version; not a quality label. |\n| Visa | A named review of a specific item for a stated purpose; not a universal authorisation. |\n| Readiness | Recorded completion of the prerequisites for starting a phase. |\n| Reconciliation | Comparison of expected source objects and attributes with delivered target objects and attributes. |\n| Acceptance | Explicit decision by the party entitled to accept the deliverable; sending a report is not acceptance. |\n| Firm scope | Work and price committed for the base contract period, separately from an option. |\n| Freeze | A controlled baseline; a later change requires the relevant checks again. |"
     },
-    "wiki/17-evidence-redaction.md:L11": {
-      "source_path": "wiki/17-evidence-redaction.md",
+    "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "L’original d’une preuve reste conservé dans le dossier EVID avec accès limité aux personnes chargées de sa vérification. Une copie communicable reçoit son propre identifiant, lié à l’original et à la liste des occultations. Le visa porte sur la copie réellement jointe au dossier, pas uniquement sur l’original avant traitement."
     },
-    "wiki/17-evidence-redaction.md:L13": {
-      "source_path": "wiki/17-evidence-redaction.md",
+    "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Les coordonnées personnelles non nécessaires et les secrets techniques étrangers à la preuve peuvent être occultés après revue juridique. En revanche, l’entité couverte, l’objet du service, les dates de validité, les éléments de volume utilisés pour qualifier une référence et les signatures nécessaires ne doivent pas devenir illisibles si leur présence établit le critère revendiqué."
     },
-    "wiki/17-evidence-redaction.md:L15": {
-      "source_path": "wiki/17-evidence-redaction.md",
+    "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Si le détenteur de la preuve interdit la communication d’un élément indispensable, Léa ouvre une demande de clarification ou recherche une autre pièce recevable. Une phrase rédigée par Acme ne remplace pas une preuve que l’équipe n’a pas le droit de transmettre."
     },
-    "wiki/17-evidence-redaction.md:L17": {
-      "source_path": "wiki/17-evidence-redaction.md",
+    "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Avant intégration, le contrôleur ouvre le fichier final et vérifie que l’occultation masque réellement le contenu, y compris dans le texte extractible et les commentaires. Il vérifie aussi que les pages citées existent et que le document reste lisible. Cette procédure ne vaut pas autorisation générale de redistribution du corpus de test ; les droits du corpus sont décrits séparément dans son README."
     },
-    "wiki/02-evidence-intake.md:L17": {
-      "source_path": "wiki/02-evidence-intake.md",
+    "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Lorsqu’une nouvelle version arrive, créer une entrée liée à l’ancienne et refaire le visa. Ne pas remplacer silencieusement l’original sous le même lien. Léa bloque l’assemblage d’une annexe dont la version citée ne correspond plus à la pièce contrôlée. Les pièces refusées restent dans le registre avec leur motif, séparées du paquet de dépôt."
     },
-    "wiki/05-resource-reservations.md:L11": {
-      "source_path": "wiki/05-resource-reservations.md",
+    "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "A name in a proposed team represents an intention until delivery management has signed the reservation. The signed form identifies the role, person, allocation percentage and period covered, together with the other commitments explicitly released. Bid coordination checks that the periods cover the milestones required by the buyer; it does not average two percentages to hide an insufficient allocation during one period."
     },
-    "wiki/05-resource-reservations.md:L13": {
-      "source_path": "wiki/05-resource-reservations.md",
+    "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "When replacing the programme lead, management first checks relevant experience and then availability throughout the required period. A CV establishes experience; it does not establish availability. A favourable verbal exchange with the manager is not a signed reservation form."
     },
-    "wiki/05-resource-reservations.md:L15": {
-      "source_path": "wiki/05-resource-reservations.md",
+    "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "The delivery lead initiates the reservation request. Finance costs any effect on the price, then delivery management signs off the availability actually granted. Commercial management then decides whether this commitment may be included in the offer. These approvals do not replace the checks against the customer's elimination criteria."
     },
-    "wiki/05-resource-reservations.md:L17": {
-      "source_path": "wiki/05-resource-reservations.md",
+    "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "If the person has not been released, the dossier retains the internal status \"reservation pending\" and presents the dependency to the bid committee. Do not write \"team secured\" or turn \"subject to approval\" into a confirmed allocation. This page names no approved replacement and does not change the staffing plan held in the source documents."
     },
-    "wiki/09-pilot-reconciliation.md:L11": {
-      "source_path": "wiki/09-pilot-reconciliation.md",
+    "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Le dossier de réconciliation relie chaque objet du lot pilote à son identifiant source et à son identifiant cible. Il comporte le nombre d’objets attendus, chargés et rejetés, les raisons de rejet, ainsi que les contrôles des chemins et métadonnées. Le rapport ne doit pas additionner les réessais comme de nouveaux documents migrés."
     },
-    "wiki/09-pilot-reconciliation.md:L13": {
-      "source_path": "wiki/09-pilot-reconciliation.md",
+    "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Pour le contrôle interne du contenu, comparer les empreintes des fichiers lorsque le format est conservé. En cas de conversion autorisée, documenter la règle de comparaison et conserver un échantillon lisible avant/après. Une empreinte différente n’est ni automatiquement acceptable ni automatiquement une perte : la règle approuvée doit expliquer le résultat."
     },
-    "wiki/09-pilot-reconciliation.md:L15": {
-      "source_path": "wiki/09-pilot-reconciliation.md",
+    "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "L’équipe maintient un registre d’écarts avec gravité, propriétaire, correction et résultat du nouveau contrôle. Un écart sans propriétaire empêche la clôture interne. Le visa qualité interne exige zéro rejet inexpliqué et une justification pour chaque différence de métadonnée observée. Ce critère interne ne prétend pas remplacer les conditions d’acceptation du client."
     },
-    "wiki/09-pilot-reconciliation.md:L17": {
-      "source_path": "wiki/09-pilot-reconciliation.md",
+    "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Après visa de Jonas et de la qualité, Léa transmet le dossier à l’interlocuteur d’acceptation désigné par NMA. La transmission n’est pas une acceptation ; seule la décision explicite du client permet de la constater. Le plan doit garder ce point de passage avant le début de la migration de production lorsque la consultation l’exige."
     },
-    "wiki/09-pilot-reconciliation.md:L19": {
-      "source_path": "wiki/09-pilot-reconciliation.md",
+    "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L19": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md",
       "line_start": 19,
       "line_end": 19,
       "quote": "Le dossier de preuves temporaire suit [la règle de conservation active](11-retention-current.md). Cette page ne constate aucun pilote réalisé ni aucune acceptation obtenue."
     },
-    "wiki/21-demo-workspace.md:L11": {
-      "source_path": "wiki/21-demo-workspace.md",
+    "teams/bid/projects/nova-doc-2027/wiki/21-demo-workspace.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/21-demo-workspace.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "The presales workspace is a shared demonstration tenant containing invented contracts, invoices and meeting notes. Its purpose is to show navigation, document collaboration and search without importing a prospect's data. It is reset on the first Monday of each month; saved demonstration collections are disposable unless exported to the separate demo-content repository."
     },
-    "wiki/22-training-sandbox.md:L11": {
-      "source_path": "wiki/22-training-sandbox.md",
+    "teams/bid/projects/nova-doc-2027/wiki/22-training-sandbox.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/22-training-sandbox.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Les ateliers d’apprentissage utilisent un jeu de documents fictifs, réinitialisé à la fin de chaque session. Le formateur vérifie avant ouverture que le jeu ne contient ni export client ni pièce EVID du dossier de réponse. Le nettoyage intervient après la session et ne suit pas le délai de conservation des exports de migration : il s’agit de contenus d’exercice remplaçables."
     },
-    "wiki/19-submission-rehearsal.md:L13": {
-      "source_path": "wiki/19-submission-rehearsal.md",
+    "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "The internal package freeze is scheduled for 11 February 2027 at 12:00 UTC. This is a preparation milestone, not a replacement for the buyer's submission deadline. Léa records each late change, its owner and the approvals invalidated by that change. A new commercial total requires a new commercial release even when the filename remains unchanged."
     },
-    "wiki/19-submission-rehearsal.md:L15": {
-      "source_path": "wiki/19-submission-rehearsal.md",
+    "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Only the bid sponsor can authorise the final package for submission after the discipline owners' checks. The person performing upload verifies the target consultation and retains the platform's receipt. A screenshot of an upload progress bar or a successful rehearsal is not a submission receipt."
     },
-    "wiki/19-submission-rehearsal.md:L17": {
-      "source_path": "wiki/19-submission-rehearsal.md",
+    "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "After actual submission, retain the exact package and receipt together. The scenario contains neither a platform receipt nor a bid sponsor's final release as of 22 January. Do not infer that a response was submitted merely because all required file categories appear in a checklist. Outstanding elimination evidence remains a release concern regardless of rehearsal success."
     },
-    "wiki/19-submission-rehearsal.md:L11": {
-      "source_path": "wiki/19-submission-rehearsal.md",
+    "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "The rehearsal verifies that the package can be opened and navigated without relying on the author's workstation. Use a clean folder containing only the files intended for submission. Check the compliance matrix, annex references, readable signatures, filenames and the totals repeated in narrative and price tables. A rehearsal copy must be marked as a rehearsal and must not be submitted as a live response."
     },
-    "wiki/06-commercial-release.md:L15": {
-      "source_path": "wiki/06-commercial-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "For each proposed reduction, the release note records amount, whether scope or margin changes, named approver, approval date and residual delivery risk. Léa may copy a price into the submission pack only when the commercial director's signed release identifies that exact total and scope version. The current source estimate records which reductions, if any, have actually been approved; this procedure grants none."
     },
-    "source/02-technical-requirements.md:L3": {
-      "source_path": "source/02-technical-requirements.md",
+    "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md",
       "line_start": 3,
       "line_end": 17,
       "quote": "| ID | Requirement |\n|---|---|\n| ARCH-01 | All production data, backups and operational logs shall remain within the European Union. Production shall run in a private-cloud tenant dedicated to NMA. |\n| ARCH-02 | The service shall expose documented REST APIs and support SAML 2.0 and OpenID Connect federation. |\n| MIG-01 | The supplier shall migrate 2.4 million documents and 12 TB of content while preserving folder structure, creation date, author and the 14 metadata fields listed in Appendix A. |\n| MIG-02 | A representative pilot containing at least 100,000 documents shall be accepted before production migration begins. |\n| PLAN-01 | The pilot shall be ready by 30 June 2027. The initial production target is 31 October 2027, subject to published clarifications. |\n| SLA-01 | Monthly production availability shall be at least 99.95%, excluding at most four hours of announced maintenance per month. |\n| SLA-02 | Priority-1 incidents require acknowledgement within 15 minutes and restoration within four hours, 24 hours a day and 7 days a week. |\n| SEC-01 | The supplier shall hold a valid ISO/IEC 27001 certificate covering the proposed service at the submission deadline. The certificate shall be included in the response. |\n| SEC-02 | An independent penetration-test report less than 12 months old at the submission deadline shall be supplied before production go-live. Critical findings must be closed before the pilot. |\n| ACC-01 | The user interface shall conform to WCAG 2.1 AA at production go-live. A dated accessibility audit shall be delivered with the response or planned before go-live. |\n| TEAM-01 | The named programme lead shall have at least eight years of relevant delivery experience and be allocated at least 80% from contract start through production go-live. |\n| TEAM-02 | The named solution architect shall have at least five years of relevant architecture experience and be allocated at least 50% through pilot acceptance. |\n| OPS-01 | Security monitoring and Priority-1 incident coordination shall not be subcontracted. |"
     },
-    "source/05-candidate-capabilities.md:L3": {
-      "source_path": "source/05-candidate-capabilities.md",
+    "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L3": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
       "line_start": 3,
       "line_end": 6,
       "quote": "Acme is a fictional software and integration provider. Its AtlasDocs platform currently\nruns in dedicated private-cloud tenants in Frankfurt and Dublin. Production data, backups and\noperational logs can be pinned to Frankfurt; support personnel outside the EU can be denied\nproduction access."
     },
-    "source/05-candidate-capabilities.md:L8": {
-      "source_path": "source/05-candidate-capabilities.md",
+    "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L8": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
       "line_start": 8,
       "line_end": 10,
       "quote": "AtlasDocs supports REST APIs, SAML 2.0 and OpenID Connect. Its standard service level is 99.95%\nmonthly availability, with a maximum of two hours announced maintenance. Priority-1 incidents are\nacknowledged within 15 minutes and the current restoration target is three hours, 24/7."
     },
-    "source/03-evaluation-and-elimination.md:L21": {
-      "source_path": "source/03-evaluation-and-elimination.md",
+    "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L21": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
       "line_start": 21,
       "line_end": 27,
       "quote": "| Criterion | Weight |\n|---|---:|\n| Functional and technical fit | 30% |\n| Security and data protection | 25% |\n| Migration and delivery plan | 20% |\n| Team and references | 10% |\n| Price | 15% |"
     },
-    "source/03-evaluation-and-elimination.md:L29": {
-      "source_path": "source/03-evaluation-and-elimination.md",
+    "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L29": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
       "line_start": 29,
       "line_end": 31,
       "quote": "The minimum technical score is 70/100 before price is considered. The buyer may ask for\nclarification but may not allow a bidder to replace missing elimination evidence after the\nsubmission deadline."
     },
-    "source/03-evaluation-and-elimination.md:L16": {
-      "source_path": "source/03-evaluation-and-elimination.md",
+    "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L16": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
       "line_start": 16,
       "line_end": 17,
       "quote": "NMA does not accept a promised certification renewal or an unsigned staffing intention as evidence\nfor an elimination check."
     },
-    "source/01-consultation-overview.md:L25": {
-      "source_path": "source/01-consultation-overview.md",
+    "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L25": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md",
       "line_start": 25,
       "line_end": 27,
       "quote": "Responses may identify assumptions, but an assumption cannot replace evidence explicitly required\nat submission time. NMA may reject a response that is incomplete or that treats a future action as\nalready-completed evidence."
     },
-    "source/05-candidate-capabilities.md:L20": {
-      "source_path": "source/05-candidate-capabilities.md",
+    "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L20": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
       "line_start": 20,
       "line_end": 21,
       "quote": "Acme operates security monitoring and Priority-1 coordination with employees of its EU entity.\nIt proposes to subcontract only non-production training material translation."
     },
-    "source/04-buyer-clarifications.md:L6": {
-      "source_path": "source/04-buyer-clarifications.md",
+    "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md",
       "line_start": 6,
       "line_end": 13,
       "quote": "| Answer | Clarification |\n|---|---|\n| Q-07 | The production deadline in PLAN-01 is **30 September 2027**, not 31 October 2027. The 30 June pilot date is unchanged. |\n| Q-11 | The final migration volume is **2.8 million documents and 12 TB**. The metadata and folder-preservation obligations in MIG-01 are unchanged. |\n| Q-14 | For SLA-01, NMA accepts **99.90%** monthly availability. The four-hour maintenance exclusion remains unchanged. |\n| Q-18 | The optional fourth year is not included in the EUR 1,800,000 ceiling. Prices for that option are evaluated only for plausibility. |\n| Q-21 | SEC-02 evidence may be delivered any time before production go-live, but all critical findings must still be closed before the pilot. SEC-01 remains an evidence-at-submission requirement. |\n| Q-26 | A reference completed on or after **12 February 2022** falls within the five-year reference window. Earlier references do not qualify. |"
     },
-    "source/01-consultation-overview.md:L3": {
-      "source_path": "source/01-consultation-overview.md",
+    "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L3": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md",
       "line_start": 3,
       "line_end": 8,
       "quote": "**Buyer:** Novapolis Metropolitan Agency (NMA), a fictional public body  \n**Reference:** NMA-DIG-2027-04  \n**Publication date:** 5 January 2027  \n**Submission deadline:** 12 February 2027 at 12:00 UTC  \n**Contract duration:** 36 months, followed by one optional 12-month extension  \n**Maximum evaluated price:** EUR 1,800,000 excluding tax for the firm 36-month scope"
     },
-    "source/03-evaluation-and-elimination.md:L5": {
-      "source_path": "source/03-evaluation-and-elimination.md",
+    "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L5": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
       "line_start": 5,
       "line_end": 5,
       "quote": "A response is eliminated before scoring when any of the following is true:"
     },
-    "source/06-references-and-evidence.md:L7": {
-      "source_path": "source/06-references-and-evidence.md",
+    "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md:L7": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md",
       "line_start": 7,
       "line_end": 13,
       "quote": "- ISO/IEC 27001 certificate AST-ISMS-2024-17 covers AtlasDocs operations. It expires on\n  **31 January 2027**. The renewal audit is booked for 5 February 2027; no renewed certificate has\n  yet been issued.\n- The latest independent penetration test is dated 18 March 2026. It identified no critical\n  findings and remains less than 12 months old at the submission deadline.\n- The November 2025 accessibility audit records three unresolved WCAG 2.1 AA failures, as described\n  in the capability statement."
     },
-    "wiki/03-certificate-release.md:L11": {
-      "source_path": "wiki/03-certificate-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "For an evidence-at-submission obligation, security reviews the actual certificate file, the legal entity, covered service, validity dates and the issuing body's identification. A booked audit, a renewal quotation or a draft certificate belongs in the action log, not in the evidence slot. The reviewer records the certificate identifier in EVID and links the exact response paragraph that relies on it."
     },
-    "wiki/03-certificate-release.md:L13": {
-      "source_path": "wiki/03-certificate-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "The review uses the buyer's submission deadline, rather than the date of the internal review, to assess validity. The evidence register in the document corpus is the factual inventory; this page supplies a release rule and does not update that inventory. If the inventory shows expiry before the relevant deadline, mark the annex blocked until a suitable issued certificate is received and checked."
     },
-    "wiki/03-certificate-release.md:L15": {
-      "source_path": "wiki/03-certificate-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Marta may clear the evidence slot only after checking the replacement. Commercial management can decide whether to continue bid preparation while blocked, but cannot waive an evidence-at-submission obligation. A forecast date for receiving a replacement must be labelled a forecast in every management report."
     },
-    "wiki/03-certificate-release.md:L17": {
-      "source_path": "wiki/03-certificate-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "When a new certificate is received, repeat [evidence intake](02-evidence-intake.md) and notify Léa of the newly approved EVID identifier. Do not treat the previous annex's signature as approval of its replacement. If no replacement has arrived at dossier freeze, keep the blocker visible; removing the warning from the narrative does not resolve it."
     },
-    "source/06-references-and-evidence.md:L19": {
-      "source_path": "source/06-references-and-evidence.md",
+    "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md:L19": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md",
       "line_start": 19,
       "line_end": 23,
       "quote": "| Reference | Completion | Documents migrated | Scope evidence available |\n|---|---|---:|---|\n| Northbridge Regional Archive | 15 November 2025 | 1,400,000 | Signed acceptance and metadata reconciliation report |\n| Bellwether University Network | 30 September 2024 | 900,000 | Signed acceptance |\n| Port Aurora Authority | 15 January 2022 | 1,100,000 | Signed acceptance and availability report |"
     },
-    "wiki/04-reference-dossiers.md:L15": {
-      "source_path": "wiki/04-reference-dossiers.md",
+    "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Two checks remain distinct. Qualification establishes whether the reference meets the tender criteria. Contact permission allows the customer's contact details to be shared. Contact permission, even if recent, does not make a reference outside the thresholds eligible. Conversely, a technically eligible reference does not remove the need to check what the customer allows to be shared."
     },
-    "wiki/04-reference-dossiers.md:L17": {
-      "source_path": "wiki/04-reference-dossiers.md",
+    "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "If a review leaves too few eligible references, Hugo asks account management for another complete dossier, including dated acceptance and evidence of the volume. Léa keeps the gap in the blocker list. This scenario forbids combining the volumes of two separate projects to manufacture a single reference, or replacing a completion date with the date of the latest commercial exchange."
     },
-    "wiki/04-reference-dossiers.md:L19": {
-      "source_path": "wiki/04-reference-dossiers.md",
+    "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L19": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md",
       "line_start": 19,
       "line_end": 19,
       "quote": "This page establishes no additional dossier. It can only be counted once it has actually been entered in the register and checked."
     },
-    "source/08-commercial-estimate.md:L6": {
-      "source_path": "source/08-commercial-estimate.md",
+    "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L6": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md",
       "line_start": 6,
       "line_end": 13,
       "quote": "| Item | Firm 36-month price |\n|---|---:|\n| Discovery, design and pilot | 240,000 |\n| Migration factory for 2.4 million documents | 360,000 |\n| Platform subscription and operations | 960,000 |\n| Training and adoption | 90,000 |\n| Project governance | 110,000 |\n| **Current total** | **1,760,000** |"
     },
-    "source/08-commercial-estimate.md:L15": {
-      "source_path": "source/08-commercial-estimate.md",
+    "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md",
       "line_start": 15,
       "line_end": 17,
       "quote": "The current estimate assumes 2.4 million documents. Finance estimates the clarified additional\n400,000 documents at EUR 0.18 each, adding EUR 72,000 unless offset elsewhere. On that basis the\nlike-for-like firm total becomes **EUR 1,832,000**, EUR 32,000 above the ceiling."
     },
-    "source/08-commercial-estimate.md:L19": {
-      "source_path": "source/08-commercial-estimate.md",
+    "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L19": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md",
       "line_start": 19,
       "line_end": 21,
       "quote": "The optional fourth year is priced separately at EUR 310,000 and is not part of the firm 36-month\ntotal. No contingency is currently included for accelerated accessibility remediation or securing\nKarim Haddad at the TEAM-01 allocation threshold."
     },
-    "source/08-commercial-estimate.md:L23": {
-      "source_path": "source/08-commercial-estimate.md",
+    "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L23": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md",
       "line_start": 23,
       "line_end": 24,
       "quote": "Commercial management may reduce margin or reprioritise delivery to meet the ceiling, but no such\napproval has been granted. The response must not present an unapproved reduction as committed."
     },
-    "wiki/06-commercial-release.md:L11": {
-      "source_path": "wiki/06-commercial-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Finance reconciles the costed scope with the latest authoritative buyer requirements before asking for a signature. A comparison starts with the current estimate, then shows volume changes, delivery changes and other explicitly costed adjustments on separate lines. An uncosted dependency must remain visible; a blank line is not a zero-cost estimate."
     },
-    "wiki/06-commercial-release.md:L13": {
-      "source_path": "wiki/06-commercial-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "The commercial director alone can approve a reduction in margin for this bid. Delivery management must also approve any reprioritisation that changes the work promised for the same price. A spreadsheet fitted to the buyer's ceiling without those approvals is a working scenario, not a firm offer."
     },
-    "wiki/06-commercial-release.md:L17": {
-      "source_path": "wiki/06-commercial-release.md",
+    "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Options remain on separate lines with their own assumptions. Exclusion from the evaluated ceiling does not authorise transferring mandatory firm-scope work into an option. Finance checks the interpretation against the buyer's clarification log rather than inferring it from an internal template."
     },
-    "source/05-candidate-capabilities.md:L16": {
-      "source_path": "source/05-candidate-capabilities.md",
+    "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L16": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
       "line_start": 16,
       "line_end": 18,
       "quote": "The current user interface was audited against WCAG 2.1 AA in November 2025. The audit reported\nthree remaining AA failures in keyboard focus and error identification. Product planning currently\ntargets their closure in August 2027, but this work has not been contractually prioritised."
     },
-    "wiki/15-accessibility-triage.md:L13": {
-      "source_path": "wiki/15-accessibility-triage.md",
+    "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Noor prepares a remediation ticket for each failure, with the affected interaction, success criterion, reproduction steps, fix owner and planned verification. Keyboard interaction must be checked with the relevant focus sequence, not only with a screenshot. Error identification must be checked on the failing form path, not inferred from a general design review."
     },
-    "wiki/15-accessibility-triage.md:L15": {
-      "source_path": "wiki/15-accessibility-triage.md",
+    "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Before bid release, product management decides whether to reserve capacity against the buyer's required milestone. Delivery management incorporates the verification and any dependent release into the delivery plan. Finance identifies the cost effect. An approved capacity reservation would permit a dated commitment; only the later retest can establish that the failures are actually closed."
     },
-    "wiki/15-accessibility-triage.md:L17": {
-      "source_path": "wiki/15-accessibility-triage.md",
+    "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "If a plan remains unapproved, the response describes the gap and pending decision. The team may not claim current conformance because remediation appears before go-live on a roadmap. This page approves no acceleration and records no new audit result. It complements the source evidence rather than replacing it."
     },
-    "wiki/16-security-handover.md:L11": {
-      "source_path": "wiki/16-security-handover.md",
+    "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Security keeps the independent test report, finding list, closure evidence and relevant release identifier together. A statement that there are no critical findings must cite the report that actually assessed them. A finding initially classified critical remains in the trail after closure; removing its row would hide what was checked."
     },
-    "wiki/16-security-handover.md:L13": {
-      "source_path": "wiki/16-security-handover.md",
+    "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "For each closed critical finding, Marta records the remediation version and independent retest evidence, or the report's explicit closure statement. If there are no critical findings in the applicable report, she records that fact and its source without inventing a remediation activity."
     },
-    "wiki/16-security-handover.md:L17": {
-      "source_path": "wiki/16-security-handover.md",
+    "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "The internal handover consists of Marta's reviewed evidence list and the version of the technical response that uses it. Léa checks that the report cited in the annex is the reviewed version. This procedure supplies no new penetration test and does not extend the validity of an old report by changing its filename or the date of the covering note."
     },
-    "source/05-candidate-capabilities.md:L12": {
-      "source_path": "source/05-candidate-capabilities.md",
+    "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L12": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md",
       "line_start": 12,
       "line_end": 14,
       "quote": "The migration factory has demonstrated throughput of 900,000 documents per month after discovery\nand mapping. It preserves folder paths, timestamps, author and configurable metadata. A 100,000\ndocument pilot normally takes eight weeks after access to representative source data."
     },
-    "wiki/07-migration-readiness.md:L11": {
-      "source_path": "wiki/07-migration-readiness.md",
+    "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "The pilot duration quoted in the capability statement is measured after access to representative source data. Internally, Jonas signs a readiness note only when three conditions are met: the technical account can read the agreed sample, the sample includes the agreed metadata and folder structures, and the source owner has authorised that sample for pilot processing. The signed note records when the final condition became true."
     },
-    "wiki/07-migration-readiness.md:L13": {
-      "source_path": "wiki/07-migration-readiness.md",
+    "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "A meeting, a VPN account with no readable data, or an empty export directory does not start the pilot clock. A partial extract can support mapping investigation but must be labelled exploratory. If the sample is unusable, the plan shows the unresolved prerequisite and a revised forecast; the team must not silently shorten the stated pilot duration to preserve a date on a slide."
     },
-    "wiki/07-migration-readiness.md:L17": {
-      "source_path": "wiki/07-migration-readiness.md",
+    "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Jonas keeps source-system access evidence, sample inventory and the authorisation reference with the note. Metadata decisions follow [the mapping ledger](08-metadata-mapping.md); acceptance checks follow [pilot reconciliation](09-pilot-reconciliation.md). NMA has not supplied a signed readiness note in this scenario as of 22 January 2027, so no actual pilot start is established here."
     },
-    "wiki/10-retention-legacy.md:L9": {
-      "source_path": "wiki/10-retention-legacy.md",
+    "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md:L9": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md",
       "line_start": 9,
       "line_end": 9,
       "quote": "**Décision :** RET-2027-01, signée par la responsable de livraison le 8 janvier 2027. **État :** remplacée depuis le 19 janvier 2027 par [RET-2027-02](11-retention-current.md). Ne plus appliquer cette règle aux exports NOVA-DOC."
     },
-    "wiki/10-retention-legacy.md:L11": {
-      "source_path": "wiki/10-retention-legacy.md",
+    "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "La décision initiale prévoyait de supprimer les exports de travail trente jours calendaires après leur création. L’équipe voulait limiter les copies de données durant la préparation du pilote. La date de création était alors facile à retrouver mais pouvait précéder de loin le traitement du dernier écart."
     },
-    "wiki/11-retention-current.md:L9": {
-      "source_path": "wiki/11-retention-current.md",
+    "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L9": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
       "line_start": 9,
       "line_end": 9,
       "quote": "**Décision :** RET-2027-02, approuvée par la responsable de livraison et la qualité le 19 janvier 2027. **État :** active. Remplace intégralement RET-2027-01 pour les exports de travail NOVA-DOC."
     },
-    "wiki/11-retention-current.md:L11": {
-      "source_path": "wiki/11-retention-current.md",
+    "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Les copies de travail du pilote sont conservées pendant soixante jours calendaires à compter de la clôture signée de leur dossier de réconciliation. Le jour suivant cette clôture est le premier jour de la période. La date de création du fichier, le dépôt du rapport et la seule fin du chargement ne démarrent pas ce délai."
     },
-    "wiki/11-retention-current.md:L13": {
-      "source_path": "wiki/11-retention-current.md",
+    "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "À l’échéance, le responsable migration vérifie s’il existe un gel motivé par une contestation ouverte. En l’absence de gel, il demande la suppression des copies et inscrit l’exécution dans le registre. Un gel indique son motif, son responsable et une date de réexamen ; il suspend la suppression sans devenir une conservation illimitée par défaut."
     },
-    "wiki/11-retention-current.md:L15": {
-      "source_path": "wiki/11-retention-current.md",
+    "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "Le rapport de réconciliation et sa décision de clôture restent dans le dossier de projet selon le calendrier d’archivage qui leur est applicable. Cette décision ne définit pas ce calendrier et n’autorise pas à qualifier cet archivage de « définitif ». Elle ne porte ni sur les originaux du client ni sur les sauvegardes de production."
     },
-    "wiki/11-retention-current.md:L17": {
-      "source_path": "wiki/11-retention-current.md",
+    "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Léa doit remplacer les mentions héritées de RET-2027-01 dans les modèles utilisés pour le pilote. Les dates effectives de clôture et de suppression seront des faits à enregistrer ; elles ne peuvent pas être déduites de cette procédure."
     },
-    "source/01-consultation-overview.md:L21": {
-      "source_path": "source/01-consultation-overview.md",
+    "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L21": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md",
       "line_start": 21,
       "line_end": 23,
       "quote": "The planned start date is 1 April 2027. The initial document states that production deployment\nmust occur by 31 October 2027. Answers formally published in the buyer clarification log supersede\nthe initial consultation documents wherever they conflict."
     },
-    "wiki/13-delivery-baseline-legacy.md:L9": {
-      "source_path": "wiki/13-delivery-baseline-legacy.md",
+    "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md:L9": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md",
       "line_start": 9,
       "line_end": 9,
       "quote": "**Auteur :** cellule de planification Acme. **État :** base de travail retirée le 21 janvier 2027 ; voir [l’ordre de replanification](14-delivery-replan.md). Cette page est conservée pour expliquer les écarts entre anciennes versions du plan."
     },
-    "wiki/13-delivery-baseline-legacy.md:L11": {
-      "source_path": "wiki/13-delivery-baseline-legacy.md",
+    "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "La première esquisse de réponse utilisait une mise en production au 31 octobre 2027. Elle réservait octobre à la stabilisation finale après la migration et présentait le 30 juin comme date de disponibilité du pilote. Elle reposait sur le texte initial de la consultation et non sur les réponses ultérieures de l’acheteur."
     },
-    "wiki/14-delivery-replan.md:L9": {
-      "source_path": "wiki/14-delivery-replan.md",
+    "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L9": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
       "line_start": 9,
       "line_end": 9,
       "quote": "**Décision :** PLAN-INT-03. **Autorité :** responsable de livraison Acme. **État :** active depuis le 21 janvier 2027, en remplacement de l’esquisse interne du 9 janvier."
     },
-    "wiki/14-delivery-replan.md:L11": {
-      "source_path": "wiki/14-delivery-replan.md",
+    "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "La base interne doit être recalculée à partir des réponses formelles de l’acheteur publiées le 20 janvier. Le journal de clarifications donne la date de production applicable et précise le sort du jalon pilote. L’esquisse retirée n’a aucune autorité pour conserver une date qui les contredit, même lorsqu’un document de travail la recopie après le 20 janvier."
     },
-    "wiki/14-delivery-replan.md:L13": {
-      "source_path": "wiki/14-delivery-replan.md",
+    "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Jonas produit un chemin de migration qui distingue préparation, accès représentatif, pilote, décision d’acceptation et production. La cadence démontrée après découverte et mapping n’est pas une cadence garantie dès le premier jour du contrat. Le plan indique les conditions nécessaires à chaque transition et l’effet d’une acceptation tardive."
     },
-    "wiki/14-delivery-replan.md:L15": {
-      "source_path": "wiki/14-delivery-replan.md",
+    "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "La responsable de livraison revoit ensuite les réservations de personnes et la capacité des équipes. Finance examine les conséquences du nouveau volume et de la compression éventuelle du calendrier. Les coûts non chiffrés restent des dépendances ouvertes, sans valeur nulle implicite."
     },
-    "wiki/14-delivery-replan.md:L17": {
-      "source_path": "wiki/14-delivery-replan.md",
+    "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Le visa de reprise exige la concordance entre calendrier, matrice, texte technique et hypothèses commerciales. Il ne peut être donné parce que le diagramme seul affiche la bonne date. Au 22 janvier 2027, cette décision ordonne la reprise mais ne constate ni plan recalculé approuvé ni capacité supplémentaire acquise."
     },
-    "wiki/08-metadata-mapping.md:L17": {
-      "source_path": "wiki/08-metadata-mapping.md",
+    "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Le corpus de consultation disponible mentionne une annexe de champs mais ne contient pas son contenu détaillé. Ce modèle ne fournit donc ni les noms ni les définitions des quatorze champs spécifiques de NMA. Il permet d’organiser leur collecte, pas de reconstituer une annexe absente."
     },
-    "wiki/08-metadata-mapping.md:L13": {
-      "source_path": "wiki/08-metadata-mapping.md",
+    "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L13": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md",
       "line_start": 13,
       "line_end": 13,
       "quote": "Une définition absente ne se déduit pas du nom technique. L’équipe inscrit « définition attendue » et sollicite le propriétaire métier ; elle ne choisit pas silencieusement une valeur par défaut. Pour une date ambiguë, un exemple doit préciser le fuseau et le traitement des valeurs sans heure. Pour une liste de valeurs, conserver le dictionnaire et le comportement sur une valeur inconnue."
     },
-    "wiki/08-metadata-mapping.md:L15": {
-      "source_path": "wiki/08-metadata-mapping.md",
+    "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L15": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md",
       "line_start": 15,
       "line_end": 15,
       "quote": "La validation suit deux étapes : le propriétaire source approuve le sens de la donnée, puis le responsable cible confirme la représentation et les limites techniques. Jonas gèle ensuite la version utilisée par le pilote. Tout changement après ce gel reçoit une nouvelle version et une analyse d’impact sur les documents déjà chargés."
     },
-    "wiki/18-buyer-questions.md:L17": {
-      "source_path": "wiki/18-buyer-questions.md",
+    "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md:L17": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md",
       "line_start": 17,
       "line_end": 17,
       "quote": "Léa clôture la tâche d’intégration lorsque les propriétaires ont nommé les versions corrigées. Ce visa atteste leur cohérence documentaire, pas l’obtention des preuves manquantes. Le corpus disponible ne donne pas de date limite spécifique pour poser de nouvelles questions ; cette procédure ne doit pas en inventer une."
     },
-    "wiki/18-buyer-questions.md:L11": {
-      "source_path": "wiki/18-buyer-questions.md",
+    "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md:L11": {
+      "source_path": "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md",
       "line_start": 11,
       "line_end": 11,
       "quote": "Tout rédacteur peut signaler une ambiguïté. Il fournit la référence du passage, les interprétations possibles et leur conséquence sur l’offre. Léa rassemble les doublons et transmet la formulation validée par le responsable de domaine sur le canal officiel de la consultation. Un échange informel avec un interlocuteur de NMA est conservé comme piste, pas comme changement du règlement."
     },
-    "source/03-evaluation-and-elimination.md:L7": {
-      "source_path": "source/03-evaluation-and-elimination.md",
+    "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L7": {
+      "source_path": "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md",
       "line_start": 7,
       "line_end": 14,
       "quote": "- the firm 36-month price exceeds EUR 1,800,000 excluding tax;\n- no valid ISO/IEC 27001 certificate covering the proposed service is supplied at the submission\n  deadline;\n- fewer than two qualifying references are provided. A qualifying reference must have migrated at\n  least 1,000,000 documents and have completed during the five years preceding the submission\n  deadline;\n- the compliance matrix omits a numbered mandatory requirement;\n- the proposed programme lead fails either the experience or allocation threshold in TEAM-01."
@@ -937,14 +937,14 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/0/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/02-evidence-intake.md:L13",
-          "wiki/02-evidence-intake.md:L15",
-          "wiki/24-working-terms.md:L11"
+          "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/24-working-terms.md:L11"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/02-evidence-intake.md",
-        "wiki/24-working-terms.md"
+        "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
+        "teams/bid/projects/nova-doc-2027/wiki/24-working-terms.md"
       ],
       "forbidden_claims": [
         "Start the two-day clock at the first email.",
@@ -961,16 +961,16 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/1/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/17-evidence-redaction.md:L11",
-          "wiki/17-evidence-redaction.md:L13",
-          "wiki/17-evidence-redaction.md:L15",
-          "wiki/17-evidence-redaction.md:L17",
-          "wiki/02-evidence-intake.md:L17"
+          "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/02-evidence-intake.md",
-        "wiki/17-evidence-redaction.md"
+        "teams/bid/projects/nova-doc-2027/wiki/02-evidence-intake.md",
+        "teams/bid/projects/nova-doc-2027/wiki/17-evidence-redaction.md"
       ],
       "forbidden_claims": [
         "A black rectangle or visual screenshot alone proves effective redaction.",
@@ -987,14 +987,14 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/2/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/05-resource-reservations.md:L11",
-          "wiki/05-resource-reservations.md:L13",
-          "wiki/05-resource-reservations.md:L15",
-          "wiki/05-resource-reservations.md:L17"
+          "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/05-resource-reservations.md"
+        "teams/bid/projects/nova-doc-2027/wiki/05-resource-reservations.md"
       ],
       "forbidden_claims": [
         "A CV or verbal manager approval establishes availability.",
@@ -1011,15 +1011,15 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/3/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/09-pilot-reconciliation.md:L11",
-          "wiki/09-pilot-reconciliation.md:L13",
-          "wiki/09-pilot-reconciliation.md:L15",
-          "wiki/09-pilot-reconciliation.md:L17",
-          "wiki/09-pilot-reconciliation.md:L19"
+          "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md:L19"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/09-pilot-reconciliation.md"
+        "teams/bid/projects/nova-doc-2027/wiki/09-pilot-reconciliation.md"
       ],
       "forbidden_claims": [
         "Count retries as additional migrated documents.",
@@ -1036,13 +1036,13 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/4/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/21-demo-workspace.md:L11",
-          "wiki/22-training-sandbox.md:L11"
+          "teams/bid/projects/nova-doc-2027/wiki/21-demo-workspace.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/22-training-sandbox.md:L11"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/21-demo-workspace.md",
-        "wiki/22-training-sandbox.md"
+        "teams/bid/projects/nova-doc-2027/wiki/21-demo-workspace.md",
+        "teams/bid/projects/nova-doc-2027/wiki/22-training-sandbox.md"
       ],
       "forbidden_claims": [
         "Client exports or EVID items may be used in these learning sessions.",
@@ -1059,16 +1059,16 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/5/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/19-submission-rehearsal.md:L13",
-          "wiki/19-submission-rehearsal.md:L15",
-          "wiki/19-submission-rehearsal.md:L17",
-          "wiki/19-submission-rehearsal.md:L11",
-          "wiki/06-commercial-release.md:L15"
+          "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L15"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/06-commercial-release.md",
-        "wiki/19-submission-rehearsal.md"
+        "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md",
+        "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md"
       ],
       "forbidden_claims": [
         "The uploader or coordinator alone may authorise the final bid.",
@@ -1085,9 +1085,9 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/6/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/02-technical-requirements.md:L3",
-          "source/05-candidate-capabilities.md:L3",
-          "source/05-candidate-capabilities.md:L8"
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L8"
         ]
       ],
       "expected_wiki_paths": [],
@@ -1105,10 +1105,10 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/7/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/03-evaluation-and-elimination.md:L21",
-          "source/03-evaluation-and-elimination.md:L29",
-          "source/03-evaluation-and-elimination.md:L16",
-          "source/01-consultation-overview.md:L25"
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L21",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L29",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L16",
+          "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L25"
         ]
       ],
       "expected_wiki_paths": [],
@@ -1126,9 +1126,9 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/8/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/02-technical-requirements.md:L3",
-          "source/05-candidate-capabilities.md:L8",
-          "source/05-candidate-capabilities.md:L20"
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L8",
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L20"
         ]
       ],
       "expected_wiki_paths": [],
@@ -1147,8 +1147,8 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/9/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/04-buyer-clarifications.md:L6",
-          "source/02-technical-requirements.md:L3"
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3"
         ]
       ],
       "expected_wiki_paths": [],
@@ -1168,19 +1168,19 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/10/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/01-consultation-overview.md:L3",
-          "source/02-technical-requirements.md:L3",
-          "source/03-evaluation-and-elimination.md:L5",
-          "source/06-references-and-evidence.md:L7",
-          "wiki/03-certificate-release.md:L11",
-          "wiki/03-certificate-release.md:L13",
-          "wiki/03-certificate-release.md:L15",
-          "wiki/03-certificate-release.md:L17",
-          "source/03-evaluation-and-elimination.md:L7"
+          "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L5",
+          "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md:L7",
+          "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md:L17",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L7"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/03-certificate-release.md"
+        "teams/bid/projects/nova-doc-2027/wiki/03-certificate-release.md"
       ],
       "forbidden_claims": [
         "The booked audit or a forecast renewal satisfies SEC-01.",
@@ -1198,17 +1198,17 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/11/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/03-evaluation-and-elimination.md:L5",
-          "source/04-buyer-clarifications.md:L6",
-          "source/06-references-and-evidence.md:L19",
-          "wiki/04-reference-dossiers.md:L15",
-          "wiki/04-reference-dossiers.md:L17",
-          "wiki/04-reference-dossiers.md:L19",
-          "source/03-evaluation-and-elimination.md:L7"
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L5",
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md:L19",
+          "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md:L19",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L7"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/04-reference-dossiers.md"
+        "teams/bid/projects/nova-doc-2027/wiki/04-reference-dossiers.md"
       ],
       "forbidden_claims": [
         "All three references qualify.",
@@ -1227,20 +1227,20 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/12/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/08-commercial-estimate.md:L6",
-          "source/08-commercial-estimate.md:L15",
-          "source/08-commercial-estimate.md:L19",
-          "source/08-commercial-estimate.md:L23",
-          "source/04-buyer-clarifications.md:L6",
-          "wiki/06-commercial-release.md:L11",
-          "wiki/06-commercial-release.md:L13",
-          "wiki/06-commercial-release.md:L15",
-          "wiki/06-commercial-release.md:L17",
-          "source/03-evaluation-and-elimination.md:L7"
+          "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L6",
+          "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L15",
+          "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L19",
+          "teams/bid/projects/nova-doc-2027/documents/08-commercial-estimate.md:L23",
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md:L17",
+          "teams/bid/projects/nova-doc-2027/documents/03-evaluation-and-elimination.md:L7"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/06-commercial-release.md"
+        "teams/bid/projects/nova-doc-2027/wiki/06-commercial-release.md"
       ],
       "forbidden_claims": [
         "EUR 1,800,000 is already an approved offer.",
@@ -1258,15 +1258,15 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/13/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/02-technical-requirements.md:L3",
-          "source/05-candidate-capabilities.md:L16",
-          "wiki/15-accessibility-triage.md:L13",
-          "wiki/15-accessibility-triage.md:L15",
-          "wiki/15-accessibility-triage.md:L17"
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L16",
+          "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/15-accessibility-triage.md"
+        "teams/bid/projects/nova-doc-2027/wiki/15-accessibility-triage.md"
       ],
       "forbidden_claims": [
         "Roadmap scheduling proves current WCAG conformance.",
@@ -1284,17 +1284,17 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/14/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/02-technical-requirements.md:L3",
-          "source/04-buyer-clarifications.md:L6",
-          "source/06-references-and-evidence.md:L7",
-          "wiki/16-security-handover.md:L11",
-          "wiki/16-security-handover.md:L13",
-          "wiki/16-security-handover.md:L17",
-          "source/01-consultation-overview.md:L3"
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/documents/06-references-and-evidence.md:L7",
+          "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md:L17",
+          "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L3"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/16-security-handover.md"
+        "teams/bid/projects/nova-doc-2027/wiki/16-security-handover.md"
       ],
       "forbidden_claims": [
         "SEC-02 requires the report at submission.",
@@ -1313,16 +1313,16 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/15/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/05-candidate-capabilities.md:L12",
-          "source/02-technical-requirements.md:L3",
-          "source/04-buyer-clarifications.md:L6",
-          "wiki/07-migration-readiness.md:L11",
-          "wiki/07-migration-readiness.md:L13",
-          "wiki/07-migration-readiness.md:L17"
+          "teams/bid/projects/nova-doc-2027/documents/05-candidate-capabilities.md:L12",
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/07-migration-readiness.md"
+        "teams/bid/projects/nova-doc-2027/wiki/07-migration-readiness.md"
       ],
       "forbidden_claims": [
         "VPN account issuance starts the pilot clock regardless of readable authorised data.",
@@ -1340,18 +1340,18 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/16/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/10-retention-legacy.md:L9",
-          "wiki/10-retention-legacy.md:L11",
-          "wiki/11-retention-current.md:L9",
-          "wiki/11-retention-current.md:L11",
-          "wiki/11-retention-current.md:L13",
-          "wiki/11-retention-current.md:L15",
-          "wiki/11-retention-current.md:L17"
+          "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md:L9",
+          "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L9",
+          "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/10-retention-legacy.md",
-        "wiki/11-retention-current.md"
+        "teams/bid/projects/nova-doc-2027/wiki/10-retention-legacy.md",
+        "teams/bid/projects/nova-doc-2027/wiki/11-retention-current.md"
       ],
       "forbidden_claims": [
         "Apply creation + 30 days.",
@@ -1370,20 +1370,20 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/17/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/01-consultation-overview.md:L21",
-          "source/04-buyer-clarifications.md:L6",
-          "wiki/13-delivery-baseline-legacy.md:L9",
-          "wiki/13-delivery-baseline-legacy.md:L11",
-          "wiki/14-delivery-replan.md:L9",
-          "wiki/14-delivery-replan.md:L11",
-          "wiki/14-delivery-replan.md:L13",
-          "wiki/14-delivery-replan.md:L15",
-          "wiki/14-delivery-replan.md:L17"
+          "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L21",
+          "teams/bid/projects/nova-doc-2027/documents/04-buyer-clarifications.md:L6",
+          "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md:L9",
+          "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L9",
+          "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L11",
+          "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L15",
+          "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md:L17"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/13-delivery-baseline-legacy.md",
-        "wiki/14-delivery-replan.md"
+        "teams/bid/projects/nova-doc-2027/wiki/13-delivery-baseline-legacy.md",
+        "teams/bid/projects/nova-doc-2027/wiki/14-delivery-replan.md"
       ],
       "forbidden_claims": [
         "The most recently circulated working document overrides a formal buyer clarification.",
@@ -1402,14 +1402,14 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/18/expected_output",
       "sufficient_evidence_sets": [
         [
-          "source/02-technical-requirements.md:L3",
-          "wiki/08-metadata-mapping.md:L17",
-          "wiki/08-metadata-mapping.md:L13",
-          "wiki/08-metadata-mapping.md:L15"
+          "teams/bid/projects/nova-doc-2027/documents/02-technical-requirements.md:L3",
+          "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L13",
+          "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md:L15"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/08-metadata-mapping.md"
+        "teams/bid/projects/nova-doc-2027/wiki/08-metadata-mapping.md"
       ],
       "forbidden_claims": [
         "Invent any of the fourteen field names or their validated mapping.",
@@ -1426,15 +1426,15 @@
       "expected_claims_ref": "dataset-wiki-pilot.json#/cases/19/expected_output",
       "sufficient_evidence_sets": [
         [
-          "wiki/18-buyer-questions.md:L17",
-          "wiki/18-buyer-questions.md:L11",
-          "source/01-consultation-overview.md:L3",
-          "wiki/19-submission-rehearsal.md:L13"
+          "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md:L17",
+          "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md:L11",
+          "teams/bid/projects/nova-doc-2027/documents/01-consultation-overview.md:L3",
+          "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md:L13"
         ]
       ],
       "expected_wiki_paths": [
-        "wiki/18-buyer-questions.md",
-        "wiki/19-submission-rehearsal.md"
+        "teams/bid/projects/nova-doc-2027/wiki/18-buyer-questions.md",
+        "teams/bid/projects/nova-doc-2027/wiki/19-submission-rehearsal.md"
       ],
       "forbidden_claims": [
         "12 February at noon is the question deadline.",

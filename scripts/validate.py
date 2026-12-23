@@ -84,7 +84,10 @@ def validate_wiki_snapshot(path):
 
 def main():
     errors, identities, total = [], set(), 0
-    paths = sorted(ROOT.glob("corpora/*/validation/dataset-*.json"))
+    paths = sorted([
+        *ROOT.glob("corpora/*/validation/dataset-*.json"),
+        *ROOT.glob("acme/validation/dataset-*.json"),
+    ])
     if not paths:
         errors.append("no datasets found")
     for path in paths:
@@ -98,7 +101,7 @@ def main():
             print(f"OK {path.relative_to(ROOT)}: {count} cases, v{doc['version']}")
         except (OSError, ValueError, TypeError, KeyError) as error:
             errors.append(f"{path.relative_to(ROOT)}: {error}")
-    manifest = ROOT / "corpora/public-tender-response/validation/wiki-pilot-evidence.json"
+    manifest = ROOT / "acme/validation/wiki-pilot-evidence.json"
     try:
         validate_wiki_snapshot(manifest)
         print("OK Wiki pilot: frozen dataset, source hashes and smoke subset")

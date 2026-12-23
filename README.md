@@ -1,31 +1,42 @@
 # fred-corpus
 
-Documents, tables and reference answers for trying Fred agents and checking their behaviour.
-Choose a corpus, give its source files to an agent, then compare the result with the supplied
-validation cases. Start manually; automate repeatable runs when ready.
+Documents, tables and reference answers for trying Fred agents and checking their
+behaviour. Start manually; automate repeatable runs when ready.
 
-**[Build the Acme demo step by step](use-cases/collaborative-bid-process/README.md)**:
-start with `acme.zip` and its four accounts, add organization and Bid documents
-and assistants, then create a reusable business process and the NOVA-DOC project.
-Finish by checking export and reimport. The guide names the account, files and
-expected result for each step, and distinguishes known gaps from verified behaviour.
+## Build the Acme workspace
 
-```mermaid
-flowchart LR
-    C["Choose a corpus"] --> F["Load sources into Fred"]
-    F --> A["Ask questions"]
-    A --> V["Inspect answers and tools"]
+**[Replay Acme on Weaver C1 (S3NS)](acme/README.md).** Dimi and Sébastien's single
+roadmap: exact accounts and roles, organization and team imports, agent descriptions
+and prompts, agreed Lightweight Bid decisions, then NOVA-DOC. Docker has reached
+process publication; replay that setup on C1, then continue with project creation.
+Export and reimport are a later, separate check.
+
+All Acme material lives in [`acme/`](acme/README.md), arranged by its destination:
+
+```text
+acme/
+  README.md                 Step-by-step journey
+  organization/             Shared documents, Wiki and Acme Guide
+  teams/bid/                Playbook, Bid Assistant and Lightweight Bid
+    projects/nova-doc-2027/  Tender documents and optional Wiki material
+  validation/               Reviewer-only answers, rubrics and evaluation variants
 ```
 
-**[Start here: the visual guide](docs/architecture/README.md)**
+Import only the document or Wiki directory named by the journey. Never give the
+agent the validation material or recursively upload the whole scenario.
+
+## Try another corpus
+
+[`corpora/`](corpora/) contains independent examples for documents, tables, images
+and research. They do not form part of Acme.
 
 | I want to... | Start with |
 | --- | --- |
-| Understand what this repository provides | [Context and boundaries](docs/architecture/01-context.md) |
-| Try an agent with a concrete example | [First answer and corpus catalogue](docs/architecture/02-usage.md) |
-| Score runs or compare prompts and skills | [Evaluation workflow](docs/architecture/03-evaluation.md) |
-| Add or update a dataset | [Quality and contributions](docs/architecture/04-quality.md) |
+| Understand repository boundaries | [Context](docs/architecture/01-context.md) |
+| Choose a corpus and get a first answer | [Usage and catalogue](docs/architecture/02-usage.md) |
+| Score runs or compare prompts and skills | [Evaluation](docs/architecture/03-evaluation.md) |
+| Add or update material | [Quality and contributions](docs/architecture/04-quality.md) |
 
-For automated evaluation, explore the open-source
-[fred-agent-evaluator](https://github.com/fred-agent/fred-agent-evaluator) companion project.
-It runs separately from this data repository; its documentation owns installation and deployment.
+For automated evaluation, use the separate
+[fred-agent-evaluator](https://github.com/fred-agent/fred-agent-evaluator) project;
+its documentation owns installation and deployment.

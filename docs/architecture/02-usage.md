@@ -41,17 +41,20 @@ when moving from manual questions to [automated evaluation](03-evaluation.md).
 | [vulnerability-scan](../../corpora/vulnerability-scan/README.md) | CSV filters, counts and scan comparison | Use tabular files | 14 |
 | [industry-ops](../../corpora/industry-ops/README.md) | Workbook joins and data versus procedure | Tabular files + documents | 15 |
 | [warfare](../../corpora/warfare/README.md) | Historical tracks, timestamps and procedures | Tabular files; documents for hybrid cases | 14 + 6 |
-| [public-tender-response](../../corpora/public-tender-response/README.md) | Conflicting evidence, Wiki and tender decisions | Documents, tabular or Wiki tools per variant | 3 + 20; 1 smoke subset |
+| [Acme / NOVA-DOC](../../acme/README.md) | Organization knowledge, collaboration and tender decisions | Documents, tabular or Wiki tools per variant | 3 + 20; 1 smoke subset, plus manual reviews |
 
-Use one library per corpus, named after its folder. Ingest only `source/`; templates are separate
-inputs. Use the scenario's dates, not today's date. The [document prompt](../../prompts/prompt-corpus.md)
+For standalone corpora, use one library per corpus, named after its folder. Ingest only `source/`;
+templates are separate inputs. Acme uses the organization, team and project destinations in
+its [journey](../../acme/README.md), with evaluation material in `acme/validation/`.
+Use the scenario's dates, not today's date. The [document prompt](../../prompts/prompt-corpus.md)
 is an optional research baseline, not a universal instruction for SQL or Wiki agents.
 
-## Two distinct Wiki uses
+## Wiki content
 
 | Purpose | Content and setup |
 | --- | --- |
-| Evaluate Wiki/document selection | Follow the [NOVA-DOC pilot](../../corpora/public-tender-response/README.md): seven source Markdown documents and 24 native Wiki pages; the staffing CSV is outside this pilot |
+| Evaluate Wiki/document selection | Follow the [NOVA-DOC pilot](../../acme/validation/README.md): seven source Markdown documents and 24 native Wiki pages; the staffing CSV is outside this pilot |
+| Populate Acme's organization Wiki | Follow the [Acme import step](../../acme/README.md#wiki-the-starting-point-for-people); its four pages are outside the frozen W0 pilot |
 | Welcome colleagues to a demo space | Publish the four [handbook pages](../../wiki-demo/) below; these are orientation content, not pilot evidence |
 
 For the handbook, create **Welcome to FredLab** from [page 1](../../wiki-demo/01-welcome-to-fredlab.md),
@@ -61,5 +64,24 @@ with three children: [Choose Your First Demo](../../wiki-demo/02-choose-your-fir
 title separately. Check the rendered formatting and replace navigation labels with actual saved
 Wiki links. Leave the special Rules page unchanged; grant Wiki read access to an agent if needed.
 The handbook is proposed demo content, not an established team policy.
+
+### Author an offline Wiki bundle
+
+Install the offline `fred-wiki` command from your Fred checkout with
+`cargo install --path libs/fred-wiki --locked`. For new material:
+
+```bash
+fred-wiki init ./my-wiki
+# Edit the generated Markdown pages, then:
+fred-wiki validate ./my-wiki
+fred-wiki pack ./my-wiki /tmp/my-wiki.zip
+```
+
+Each directory needs one `type: hub` page; each page needs native frontmatter and
+an initial H1 title. Packing validates native pages and links and refuses to
+overwrite an existing output. It needs no running Fred instance. The command's
+README in Fred defines the exact profile and limits. Keep documents, workbooks
+and validation material outside the page-only bundle. For the existing Acme pages,
+use the command and import procedure in the [Acme journey](../../acme/README.md#wiki-the-starting-point-for-people).
 
 [Previous: context](01-context.md) · [Guide](README.md) · [Next: evaluation](03-evaluation.md)
