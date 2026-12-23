@@ -1,10 +1,21 @@
 # Acme: replay the demo on Weaver C1 (S3NS)
 
-Start with the small Acme demo, add its company and Bid documents, describe the
-team's reusable way of working, then apply it when NOVA-DOC arrives. Three
-colleagues prepare the bid through the UI. Validate that experience before
-exporting and reimporting the completed workspace. This is Dimi and Sébastien's
-single roadmap for recreating the Docker demo on C1 and continuing it there.
+Dimi and Sébastien's roadmap to recreate the Docker demo on C1 and continue it there.
+
+## Keycloak accounts to create
+
+Create these four users in the Keycloak realm used by Weaver C1.
+Copy **Username** exactly: lowercase, no accents, `firstname.lastname`.
+
+| Username | First name | Last name | Demo email |
+| --- | --- | --- | --- |
+| `alice.watson` | Alice | Watson | `alice@acme.example` |
+| `lea.morel` | Léa | Morel | `lea@acme.example` |
+| `elena.rossi` | Elena | Rossi | `elena@acme.example` |
+| `marta.silva` | Marta | Silva | `marta@acme.example` |
+
+The demo emails are fictional; use approved addresses if C1 requires verified mailboxes.
+Assign the [Fred space roles below](#manual-provisioning-and-exact-grants) in Fred.
 
 ## Roadmap and current handover
 
@@ -125,29 +136,18 @@ demo password is suitable. Never commit passwords, tokens or provider keys here.
 
 ### Manual provisioning and exact grants
 
-If the bundle is not used, create or reconcile these four identities through C1's
-identity administration, then create **Acme**, and **Bid** and **Cybersecurity**
+If the bundle is not used, create or reconcile the [four Keycloak accounts above](#keycloak-accounts-to-create),
+then create **Acme**, and **Bid** and **Cybersecurity**
 under Acme. Grant exactly the matrix below using Fred's space administration.
 No project is created at this stage. Reuse matching accounts and spaces instead
 of creating duplicates; an existing name alone does not prove correct grants.
 
-| Username | Display name | Demo email |
-| --- | --- | --- |
-| `alice.watson` | Alice Watson | `alice@acme.example` |
-| `lea.morel` | Léa Morel | `lea@acme.example` |
-| `elena.rossi` | Elena Rossi | `elena@acme.example` |
-| `marta.silva` | Marta Silva | `marta@acme.example` |
-
-These are fictional profile addresses, not working mailboxes. If C1 requires
-verified addresses, use approved addresses and record the mapping while retaining
-the usernames and display names.
-
-| Account | Acme | Bid | Cybersecurity | NOVA-DOC 2027, step 5 |
+| Username | Acme | Bid | Cybersecurity | NOVA-DOC 2027, step 5 |
 | --- | --- | --- | --- | --- |
-| Alice | Organization Admin + Owner + Editor + Analyst | — | — | — |
-| Léa | Member | Owner + Editor + Analyst | — | Owner + Editor + Analyst |
-| Elena | Member | Editor | — | Editor |
-| Marta | Member | Editor | Owner + Editor + Analyst | Editor |
+| `alice.watson` | Organization Admin + Owner + Editor + Analyst | — | — | — |
+| `lea.morel` | Member | Owner + Editor + Analyst | — | Owner + Editor + Analyst |
+| `elena.rossi` | Member | Editor | — | Editor |
+| `marta.silva` | Member | Editor | Owner + Editor + Analyst | Editor |
 
 Role identifiers are `organization_admin`, `owner`, `editor`, `analyst`, `member`.
 `—` means no grant. None of these accounts has a platform role. The platform setup

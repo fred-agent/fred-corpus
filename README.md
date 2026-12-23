@@ -5,6 +5,8 @@ behaviour. Start manually; automate repeatable runs when ready.
 
 ## Build the Acme workspace
 
+**Create the four Keycloak accounts:** [exact usernames and profile fields](acme/README.md#keycloak-accounts-to-create).
+
 **[Replay Acme on Weaver C1 (S3NS)](acme/README.md).** Dimi and Sébastien's single
 roadmap: exact accounts and roles, organization and team imports, agent descriptions
 and prompts, agreed Lightweight Bid decisions, then NOVA-DOC. Docker has reached
