@@ -5,13 +5,10 @@ behaviour. Start manually; automate repeatable runs when ready.
 
 ## Build the Acme workspace
 
-**Create the four Keycloak accounts:** [exact usernames and profile fields](acme/README.md#keycloak-accounts-to-create).
+**Create the six Keycloak accounts:** [exact usernames and profile fields](acme/README.md#keycloak-accounts-to-create).
 
-**[Replay Acme on Weaver C1 (S3NS)](acme/README.md).** Dimi and Sébastien's single
-roadmap: exact accounts and roles, organization and team imports, agent descriptions
-and prompts, agreed Lightweight Bid decisions, then NOVA-DOC. Docker has reached
-process publication; replay that setup on C1, then continue with project creation.
-Export and reimport are a later, separate check.
+**[Set up the complete Acme demo](acme/README.md):** accounts and roles, documents
+and Wiki, agents, Lightweight Bid process, then the NOVA-DOC project.
 
 All Acme material lives in [`acme/`](acme/README.md), arranged by its destination:
 

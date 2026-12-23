@@ -1,6 +1,6 @@
 # Acme Company Profile
 
-**Document:** ORG-01 | **Version:** 1.0 | **Effective:** 22 January 2027
+**Document:** ORG-01 | **Version:** 1.1 | **Effective:** 22 January 2027
 **Audience:** all colleagues | **Content steward:** Alice Watson
 **Classification:** internal, organization-wide. Acme and the operating examples are fictional.
 
@@ -44,6 +44,12 @@ and assembles a consistent response. Elena Rossi prepares the technical proposal
 delivery plan and acts as the engineering liaison for this scenario. Marta Silva leads
 Cybersecurity and contributes security and risk analysis to Bid. Her presence in both groups
 does not make every Cybersecurity working document appropriate for the whole Bid team.
+
+Nora Benali and Hugo Laurent work with Marta in Cybersecurity. Nora follows security
+findings and treatment actions; Hugo prepares evidence and customer assurance material.
+They use the organization's common security references and keep team working material
+in Cybersecurity. They are not members of Bid or its customer projects. Their work
+supports the existing finding owners and does not change the workbook's assignments.
 
 Alice Watson maintains Acme's organization workspace and the common information published
 there. She configures its models, agent offerings and connections. Those application rights

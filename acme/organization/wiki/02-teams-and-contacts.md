@@ -16,11 +16,14 @@ tags: ["organization", "teams", "contacts"]
 | Léa Morel | Bid coordination, response ownership and outstanding approvals | Customer question, deadline and current project record |
 | Elena Rossi | Technical proposal, delivery assumptions and engineering liaison | Service scope, affected environment and available evidence |
 | Marta Silva | Security reviews, vulnerability coordination and customer assurance | Scope, sensitivity, evidence and decision date |
+| Nora Benali | Security findings and treatment follow-up | Finding ID, applicability, owner and treatment evidence |
+| Hugo Laurent | Security evidence and customer assurance material | Requested claim, audience, supporting records and missing evidence |
 
 Bid brings Léa, Elena and Marta together to prepare a consistent proposal. Cybersecurity
-is led by Marta and covers common security guidance, exposure assessment and treatment
-follow-up. Software Development builds and verifies product changes; Elena is its liaison
-in this scenario. These contacts do not create extra application accounts or teams.
+brings Marta, Nora and Hugo together for security guidance, exposure assessment,
+treatment follow-up and assurance evidence. Nora and Hugo have no Bid membership.
+Software Development builds and verifies product changes; Elena is its liaison,
+without a separate team in this scenario.
 
 ## A practical handover
 

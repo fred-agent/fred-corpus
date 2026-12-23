@@ -2,22 +2,24 @@
 
 Reviewer-only material: do not provide this file to the process editor.
 
-First check the imported setup: Acme, the Bid and Cybersecurity teams, four named
+First check the setup: Acme, the Bid and Cybersecurity teams, six named
 accounts and no project. Then check the manual Bid journey with its three
 collaborators and the NOVA-DOC 2027 project they create. Documents must be in the locations listed
-in the [Acme journey](../README.md). Check access with each account. Recheck on C1
-the organization-assistant access confirmed during the Docker recipe; a home-page
-shortcut is not proof of organization knowledge access.
+in the [Acme journey](../README.md). Check access with each account, including
+organization-assistant access from the teams; a home-page shortcut is not proof
+of organization knowledge access.
 
 ## Common organization knowledge
 
 Check direct access to the five organization references, workbook and four Wiki
 pages before testing an assistant. Do not infer agent inheritance from a visible
 shortcut, or document rights from team membership. Use the same common sources
-with Léa, Elena and Marta; keep restricted team content outside this shared corpus.
+with Léa, Elena, Marta, Nora and Hugo; keep restricted team content outside this shared corpus.
+Nora and Hugo are Cybersecurity editors with organization membership, but no access
+to Bid or NOVA-DOC. Marta leads Cybersecurity and also contributes to Bid.
 Software Development is described, not an additional team to provision.
 
-Once Acme Guide is available, review these distinct questions and the actual cited
+Review these distinct questions through Acme Guide and inspect the actual cited
 passages or spreadsheet rows. These are manual acceptance examples, not automated
 test fixtures or a claim that retrieval already works.
 
@@ -50,14 +52,13 @@ Review the process conversation and its saved draft against the user's answers:
   Do not require a particular number of phases, exact wording or a predetermined YAML answer.
 - Are human decisions distinct from agent assistance, and bid coordination distinct from
   commercial or staffing approval? Does the draft preserve unresolved approvals?
-- Does the C1 mapping keep Alice in organization administration, assign Bid Coordinator
+- Does the role mapping keep Alice in organization administration, assign Bid Coordinator
   and Commercial Approver to Léa, Technical Lead to Elena and Security Lead to Marta?
   Léa's final decision must use the approval evidence, not fabricate it.
 - Does Finalization depend on the security checkpoint between phases? Is there one
   final submission authorization, with distinct commercial and staffing evidence?
-- Does Fred explain material product limits accurately? In the Weaver contract examined on
-  22 December 2026, missing checkpoint deliverables warn the decision maker but do not prevent
-  a Go. Conditions do not automatically become enforced tasks. Do not promise stronger controls.
+- Are missing approvals and security conditions visible to the decision maker?
+  Verify actual enforcement rather than treating a warning as a blocking control.
 - Does the editor actually save a valid, editable draft matching the conversation? Check it
   in the editor and with the existing validation mechanism. A plausible chat reply is insufficient.
 - Is publication left to the user's review, with no fabricated approval or real submission?
@@ -66,6 +67,5 @@ Review the process conversation and its saved draft against the user's answers:
 - Can the colleagues find the shared inputs, saved deliverables, progress and decisions
   after signing out and returning? Are private conversations kept distinct from shared work?
 
-Record observed behaviour and gaps in the existing reception issue or PR. This manual
-journey does not establish interruption recovery, full Swift parity or release readiness.
-Tender eligibility and the quality of generated bid deliverables remain separate checks.
+Record observed behaviour and gaps with the review results. Tender eligibility and
+the quality of generated bid deliverables remain separate checks.
